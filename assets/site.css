@@ -1,0 +1,74 @@
+/* The Thrive Hub – CSS dùng chung cho mọi trang
+   Màu: xanh đá #3e5372 (header), navy đậm #14273d, navy logo #2e5370, vàng #ffc21a
+   Chữ: Be Vietnam Pro cho cả tiêu đề và nội dung */
+:root{color-scheme:light dark;--slate:#3e5372;--navy:#2e5370;--deep:#14273d;--gold:#ffc21a;--goldtx:light-dark(#a86f00,#ffc21a);
+--bg:light-dark(#f5f7fa,#0f1c2c);--alt:light-dark(#e9eff5,#132338);--card:light-dark(#fff,#18293f);--ink:light-dark(#142233,#e8eef5);--mute:light-dark(#4e5f72,#a9b8c8);--line:light-dark(#dde4ec,#2a3e57)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.15;text-wrap:balance;margin:0 0 .5em}
+h1,h2{font-weight:800}
+h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:19px;font-weight:700}
+img{max-width:100%;display:block}
+a{color:inherit}.wrap{max-width:1200px;margin:0 auto}.band{padding:clamp(48px,6vw,88px) max(5vw,16px)}
+.alt{background:var(--alt)}.dark{background:var(--deep);color:#fff}.dark .lede{color:#b9cadb}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;text-decoration:none;border:2px solid transparent;cursor:pointer;font:inherit;font-weight:700;text-align:center}
+.btn.gold{background:var(--gold);color:#14273d}.btn.ghost{border-color:currentColor}.btn.navy{background:var(--deep);color:#fff}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.lede{color:var(--mute);max-width:64ch;font-size:17px}
+.tag{display:inline-block;font-size:14px;font-weight:600;color:var(--goldtx);margin-bottom:12px}.dark .tag,.hero .tag{color:var(--gold)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.grid{display:grid;gap:20px}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px 22px}
+.card p{color:var(--mute);font-size:15px;margin:0}
+.dark .card{background:#1d3550;border-color:#ffffff1f;color:#fff}.dark .card p{color:#d3e0ec}
+.num{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--navy);color:var(--gold);font-weight:800;margin-bottom:14px}
+.dark .num{background:var(--gold);color:#14273d}
+.note{font-size:13px;color:var(--mute);margin-top:14px}.dark .note{color:#9fb1c4}
+.hero{background:radial-gradient(120% 90% at 80% 20%,#55779a 0%,var(--slate) 40%,var(--deep) 100%);color:#fff}
+.hero h1{font-size:clamp(34px,4.6vw,54px)}.hero h1 span{color:var(--gold)}.hero p{color:#d3e0ec;font-size:18px;max-width:58ch}
+.ph{border-radius:18px;overflow:hidden;box-shadow:0 18px 40px #14273d40;background:var(--card)}.ph img{width:100%;height:100%;object-fit:cover}
+.cap{font-size:13px;color:var(--mute);margin-top:8px}
+.logos{background:#fff;border-radius:18px;padding:18px;border:1px solid var(--line)}
+@media(max-width:900px){.g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.g2,.g3,.g4{grid-template-columns:1fr}}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* Thanh dự thảo */
+.proto{background:var(--gold);color:#14273d;text-align:center;font-size:13px;font-weight:600;padding:6px 12px}
+/* Header */
+header.top{position:sticky;top:0;z-index:20;background:var(--slate);color:#fff;box-shadow:0 2px 12px #0003}
+.nav{display:flex;align-items:center;gap:20px;padding:10px max(4vw,16px);max-width:1340px;margin:0 auto;position:relative}
+.brand{display:flex;align-items:center;gap:18px;text-decoration:none;flex:none}
+.brand img{height:52px;width:auto}.brand i{width:1px;height:40px;background:#ffffff59}
+.brand b{font-family:Montserrat,sans-serif;font-weight:700;font-size:17px;line-height:1.25;color:#fff;max-width:12em}
+.menu{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap}
+.menu a{text-decoration:none;font-size:15px;padding:8px 10px;border-radius:8px;color:#e3ebf3}.menu a:hover,.menu a[aria-current]{background:#ffffff1f;color:#fff}
+.nav>.btn{min-height:42px;flex:none}
+.burger{display:none;margin-left:auto;background:none;border:1px solid #ffffff55;color:#fff;border-radius:8px;width:44px;height:44px;font-size:20px;cursor:pointer;flex:none}
+@media(max-width:1240px){.burger{display:block}.menu{display:none;position:absolute;left:0;right:0;top:100%;background:var(--slate);flex-direction:column;padding:8px max(4vw,16px) 16px;box-shadow:0 12px 20px #0003}.menu.open{display:flex}.nav>.btn{display:none}}
+@media(max-width:600px){.brand b{font-size:14px}.brand img{height:42px}.brand{gap:12px}}
+/* Footer */
+footer.site{background:#0b1626;color:#9fb1c4;font-size:14px;padding:40px max(5vw,16px) 28px}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:28px;max-width:1200px;margin:0 auto}
+footer.site h4{color:#fff;font-size:15px;margin:0 0 10px}footer.site a{color:#d6e2ef;text-decoration:none;display:block;padding:3px 0}footer.site a:hover{text-decoration:underline}
+footer.site .bot{max-width:1200px;margin:26px auto 0;padding-top:18px;border-top:1px solid #ffffff1a}
+footer.site img{height:46px;margin-bottom:10px;border-radius:6px}
+@media(max-width:800px){footer.site .cols{grid-template-columns:1fr 1fr}}@media(max-width:480px){footer.site .cols{grid-template-columns:1fr}}
+/* Form */
+.ct{background:linear-gradient(160deg,var(--navy),var(--deep));color:#fff}
+.ctg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px}
+.info{list-style:none;padding:0;margin:22px 0 0}.info li{padding:12px 0;border-bottom:1px solid #ffffff22}.info small{display:block;color:#b9cadb;font-size:13px}
+form.f{background:#fff;color:#14273d;border-radius:20px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form.f .full{grid-column:1/-1}
+form.f label{font-weight:600;font-size:14px;display:grid;gap:6px}
+form.f input,form.f select,form.f textarea{font:inherit;font-size:16px;padding:11px 14px;border:1px solid #c9d4e0;border-radius:10px;background:#fff;color:#14273d;min-height:46px;width:100%}
+form.f .chk{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px}form.f .chk label{display:flex;gap:8px;font-weight:400;align-items:center}form.f .chk input{width:20px;min-height:20px}
+.ok{display:none;background:#e7f6ec;color:#1b5e33;padding:12px 14px;border-radius:10px;font-size:15px}
+@media(max-width:860px){.ctg{grid-template-columns:1fr}}@media(max-width:520px){form.f{grid-template-columns:1fr}}
+
+/* Hiệu ứng phát sáng khi rê chuột (thẻ) */
+.glow{transition:transform .25s,box-shadow .25s,border-color .25s}
+.glow:hover{transform:translateY(-2px);border-color:light-dark(rgba(46,83,112,.6),rgba(255,255,255,.92));box-shadow:0 0 8px light-dark(rgba(46,83,112,.5),rgba(255,255,255,.75)),0 0 26px light-dark(rgba(46,83,112,.28),rgba(255,255,255,.4)),inset 0 0 8px light-dark(rgba(46,83,112,.14),rgba(255,255,255,.25))}
+.dark .glow:hover{border-color:rgba(255,255,255,.92);box-shadow:0 0 8px rgba(255,255,255,.75),0 0 26px rgba(255,255,255,.4),inset 0 0 8px rgba(255,255,255,.25)}
