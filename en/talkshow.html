@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Talkshow Library – The Thrive Hub</title>
+<meta name="description" content="Every The Thrive Hub talkshow since 2024: Heart-to-Heart with Phước Trần, Skill Up 60', Trạm Tiếp Nối, M2M and Pharma in Transition.">
+<link rel="icon" href="../assets/logo.png">
+<link rel="alternate" hreflang="vi" href="../talkshow.html"><link rel="alternate" hreflang="en" href="talkshow.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Montserrat:wght@700&display=swap">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="top">
+  <nav class="nav" aria-label="Main navigation">
+    <a class="brand" href="index.html" aria-label="The Thrive Hub – Home"><img src="../assets/wordmark.png" alt="The Thrive Hub"><i aria-hidden="true"></i><b>Navigating Futures, Building Leaders.</b></a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+    <div class="menu" id="menu"><a href="diem-tin.html">News</a><a href="cong-dong.html" aria-current="page">Community</a><a href="dao-tao.html">Training</a><a href="doanh-nghiep.html">For Business</a><a href="dao-tao.html#coaching">Coaching</a><a href="dao-tao.html#sms">SMS Certification</a><a href="sach.html">Books</a><a href="index.html#ve-chung-toi">About</a><a href="index.html#lien-he">Contact</a></div>
+    <div class="lang" role="group" aria-label="Ngôn ngữ / Language"><a href="../talkshow.html" hreflang="vi" lang="vi">VI</a><b aria-current="true">EN</b></div>
+    <a class="btn gold" href="index.html#lien-he">Book a consultation</a>
+  </nav>
+</header>
+<main>
+<style>
+.th .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
+.th .nums{display:flex;gap:30px;flex-wrap:wrap;margin-top:26px}.th .nums b{display:block;font-size:30px;color:#fff}.th .nums span{font-size:14px;color:#c4d3e2}
+.th .stack{position:relative;aspect-ratio:4/3;max-width:460px;width:100%;justify-self:center}
+.th .stack img{position:absolute;width:72%;border-radius:12px;box-shadow:0 18px 40px #0007;border:3px solid #fff}
+.th .stack img:nth-child(1){left:0;top:4%;transform:rotate(-6deg)}.th .stack img:nth-child(2){right:0;top:0;transform:rotate(5deg)}.th .stack img:nth-child(3){left:14%;bottom:0;transform:rotate(-1deg)}
+@media(max-width:820px){.th .wrap{grid-template-columns:1fr}.th .stack{max-width:340px}}
+</style>
+<section class="hero band th">
+  <div class="wrap">
+    <div>
+      <span class="tag">Talkshow library</span>
+      <h1>More than <span>25 talkshows</span> for the pharma community</h1>
+      <p>From “Heart-to-Heart with Phước Trần” in 2024 to the Skill Up 60', Trạm Tiếp Nối, M2M and Pharma in Transition series – each one a real career story from people in the industry. Talkshows are held in Vietnamese.</p>
+      <div class="nums"><div><b id="nAll">29</b><span>events</span></div><div><b>3</b><span>years running</span></div><div><b>20+</b><span>guest speakers</span></div></div>
+    </div>
+    <div class="stack" aria-hidden="true"><img src="../assets/talkshow/ts-29.jpg" alt=""><img src="../assets/talkshow/ts-26.jpg" alt=""><img src="../assets/talkshow/ts-16.jpg" alt=""></div>
+  </div>
+</section>
+
+<style>
+.flt{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:26px}
+.flt button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
+.flt button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.flt input{min-height:44px;font:inherit;font-size:16px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);margin-left:auto;width:min(100%,300px)}
+.yr{margin-bottom:38px}.yr h2{display:flex;align-items:baseline;gap:12px}.yr h2 small{font-size:15px;font-weight:600;color:var(--mute)}
+.grid-ts{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
+.tsc{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;text-align:left;padding:0;font:inherit;color:inherit;transition:transform .2s,box-shadow .2s}
+.tsc:hover{transform:translateY(-3px);box-shadow:0 14px 30px #14273d26}
+.tsc .im{aspect-ratio:16/10;background:#14273d;display:grid;place-items:center;overflow:hidden}.tsc .im img{width:100%;height:100%;object-fit:contain}
+.tsc .b{padding:14px 16px 16px;display:grid;gap:6px}
+.tsc .d{font-size:13px;font-weight:700;color:var(--goldtx)}.tsc h3{font-size:16px;margin:0;line-height:1.3}
+.tsc .s{font-size:14px;color:var(--mute)}.tsc .sr{font-size:12px;font-weight:700;display:inline-block;background:var(--alt);border-radius:999px;padding:2px 10px;width:max-content}
+.empty{display:none;color:var(--mute);padding:30px 0}
+dialog{border:0;border-radius:18px;padding:0;max-width:min(980px,94vw);width:100%;background:var(--card);color:var(--ink)}
+dialog::backdrop{background:#0b1626cc}
+dialog img{width:100%;max-height:72vh;object-fit:contain;background:#14273d;display:block}
+dialog .cap{padding:16px 20px 20px;display:grid;gap:6px;font-size:15px}dialog .cap b{font-size:18px}
+dialog .x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#14273d;font-size:20px;cursor:pointer;box-shadow:0 4px 12px #0004}
+dialog .nv{display:flex;gap:10px;padding:0 20px 20px}
+</style>
+<section class="band" id="kho">
+  <div class="wrap">
+    <div class="flt" role="group" aria-label="Filter by year">
+      <button type="button" data-y="all" aria-pressed="true">All</button>
+      <button type="button" data-y="2026" aria-pressed="false">2026</button>
+      <button type="button" data-y="2025" aria-pressed="false">2025</button>
+      <button type="button" data-y="2024" aria-pressed="false">2024</button>
+      <input type="search" id="q" placeholder="Search topics, speakers…" aria-label="Search talkshows">
+    </div>
+    <div id="list"></div>
+    <p class="empty" id="empty">No matching talkshows found.</p>
+  </div>
+</section>
+
+<dialog id="dlg" aria-label="Poster talkshow">
+  <button class="x" type="button" id="dx" aria-label="Close">✕</button>
+  <img id="di" alt="">
+  <div class="cap"><span class="d" id="dd" style="color:var(--goldtx);font-weight:700"></span><b id="dt"></b><span id="ds"></span><span id="dp" style="color:var(--mute)"></span></div>
+  <div class="nv"><button class="btn ghost" type="button" id="dprev">← Previous</button><button class="btn ghost" type="button" id="dnext">Next →</button></div>
+</dialog>
+
+<script>
+{
+const T=[
+["29","2026","20/09/2026 · 16h00–17h30","Pharma in Transition – Bắt nhịp thị trường, đón đầu cơ hội","NCS.DS. Fiona Trần; Trịnh Hoài Văn (Certified Facilitator & Professional Coach)","Online · MS Teams","Talkshow"],
+["28","2026","31/05/2026 · 16h00–17h30","Marketing thực chiến: Từ ý tưởng đến thị trường","ThS. DS. Võ Thị Trang (Marketing Manager); NCS.DS. Fiona Trần","Online","Talkshow"],
+["27","2026","19/04/2026 · 13h30–16h00","Xu hướng mới trong phát triển sự nghiệp Dược sĩ – cùng Fahasa","NCS.DS. Fiona Trần; Lê Cao Bảo (Phó GĐ Marketing, FPT Long Châu); Nguyễn Vũ Tú Anh (Chuyên gia tuyển dụng & thu hút nhân tài)","Offline · Nhà sách Fahasa Xuân Thu, 391A Trần Hưng Đạo, TP.HCM","Ra mắt sách"],
+["26","2026","08/03/2026 · 09h00–12h00","M2M: Next Move 2026 – Định vị để bứt tốc","NCS.DS. Fiona Trần; DS. Nguyễn Thành Luân (Marketing & Commercial Strategy Director); Trần Duy Long (MSD); Dương Thị Hải Yến (Abbott)","Offline","M2M"],
+["25","2025","09/11/2025 · 16h00","Trạm Tiếp Nối – Career Reset: Chọn đúng nơi, xây đúng hướng","Julia Trần (Ngọc Anh) – Leadership Coach; DS. Phước Trần","Online · MS Teams","Trạm Tiếp Nối"],
+["24","2025","21/09/2025 · 16h00","Trạm Tiếp Nối – Sales & Marketing trong thời kỳ biến động","Khả năng thích ứng · Tư duy học hỏi liên tục · Kết nối & hợp tác","Online · MS Teams","Trạm Tiếp Nối"],
+["23","2025","10/08/2025 · 16h00","Hiểu để làm chủ Luật Dược – Buổi 2","ThS. DS. Hồ Thị Xuân Hương; NCS. DS. Phước Trần","Online · MS Teams","Pháp lý"],
+["22","2025","27/07/2025 · 16h00","Hiểu để làm chủ Luật Dược – Buổi 1: Cập nhật luật quảng cáo thông tin thuốc","ThS. DS. Hồ Thị Xuân Hương; ThS. DS. Phước Trần","Online · MS Teams","Pháp lý"],
+["21","2025","08/06/2025 · 10h00–11h30","Trạm kết nối Sales & Marketing Dược thực chiến: Xu hướng hay Đam mê?","ThS. DS. Phan Công Thoại (Sanofi); DS. Trung Thu; DS. Phước Trần","Online","Trạm Tiếp Nối"],
+["20","2025","11/05/2025 · 16h00","Trạm Tiếp Nối – Từ tay mơ đến Marketer thực chiến","ThS. DS. Ngô Thị Phương Thảo (Marketing Manager, Servier); NCS. DS. Phước Trần; CMO. DS. Lê Thiện Tâm","Online · MS Teams","Trạm Tiếp Nối"],
+["19","2025","13/04/2025 · 10h00–12h00","Trạm Tiếp Nối – Thủ lĩnh Sales thế hệ mới","Từ nhân viên lên quản lý khi xây dựng kế hoạch kinh doanh","Online","Trạm Tiếp Nối"],
+["18","2025","09/02/2025 · 10h00–12h00","Talkshow khai xuân – Bên trái ngành, liệu bên phải có thành công?","Vì sao Dược sĩ chọn Sales & Marketing","Offline (TP. Thủ Đức) · Online · Livestream","Talkshow"],
+["17","2025","19/01/2025 · 14h00–16h00","Kick-off Thrive Talent 2025","Explorer · Practitioner · Ambassador","Online","Thrive Talent"],
+["16","2024","29/12/2024 · 19h30","Together We Thrive – Core Competencies in Sales & Marketing","Trần Thùy Dương; Lê Thị Thu Hiền (UIP); Nguyễn Thành Nhân (BD); Phan Công Thoại (Sanofi); Đào Võ; DS. Phước Trần","Livestream · Thrive Awards 2024","Sự kiện"],
+["15","2024","01/12/2024 · 20h00–21h00","Skill Up 60' – Vai trò của Dược sĩ trong mảng trang thiết bị y tế","DS. Phước Trần; DS. Giang Phạm (Cựu Business Manager, Becton Dickinson)","Online","Skill Up"],
+["14","2024","17/11/2024 · 09h00–10h00","Skill Up 60' – Giải mã áp lực deadline","DS. Phước Trần; DS. Đào Võ (Cựu Business Unit Director, MSD)","Online","Skill Up"],
+["13","2024","06/11/2024 · 20h00–21h00","Skill Up 60' – Xu hướng mới trong phát triển kỹ năng cho nhà lãnh đạo","Trần Thị Tuyết Nhung (Giám đốc Nhân sự, AstraZeneca VN); DS. Phước Trần","Online","Skill Up"],
+["12","2024","13/10/2024 · 20h00–21h00","Skill Up 60' – Skill Stacking: Kỹ năng chồng kỹ năng, đột phá tương lai","DS. Phước Trần","Online","Skill Up"],
+["11","2024","22/09/2024 · 20h00–21h00","Skill Up 60' – Nghệ thuật hài hước nơi công sở: Chìa khoá thành công","DS. Phước Trần; Văn Vĩnh Hiệp (Nguyên GĐ Thương mại Novo Nordisk, nguyên GĐ Marketing Abbott)","Online","Skill Up"],
+["10","2024","28/07/2024 · 20h00–21h30","Phản hồi hiệu quả – Thành công rộn rã","DS. Phước Trần; Vĩnh Hiệp (Abbott, Novo Nordisk); Lài Trương (HR Director, UIP)","Online · MS Teams","Talkshow"],
+["09","2024","23/06/2024 · 20h00–21h30","Tâm sự cùng chị Phước Trần & cộng sự – Quy trình thầu bệnh viện: Cập nhật & xu hướng","DS. Phước Trần & cộng sự","Online · MS Teams","Tâm sự"],
+["08","2024","22/06/2024 · 08h30–10h00","Xây dựng thương hiệu: Từ nhãn hàng đến các chuyên gia sức khỏe","DS. Phước Trần; BS. Nhã Khanh","Online · MS Teams · Live","Talkshow"],
+["07","2024","02/06/2024 · 20h00–21h30","Hoà nhập môi trường mới","Phạm Thanh Hương (Sale Development Advisor); Phước Trần","Online","Community Engagement"],
+["06","2024","12/05/2024 · 20h00–21h30","Kết nối hiệu quả – Dẫn lối vươn xa","Nguyễn Thành Nhân (Head of Marketing, Abbott Rapid Diagnostics); Phước Trần","Online","Community Engagement"],
+["05","2024","05/05/2024 · 20h00–21h30","SMS Certification – Chia sẻ sợ hãi, sải bước tự tin","DS. Phước Trần; DS. Trang Phạm","Online","SMS"],
+["04","2024","14/04/2024 · 20h00–21h00","Xây dựng thương hiệu cá nhân","Trang Phạm (RPh, Pharmacy Manager)","Online","Community Engagement"],
+["03","2024","07/04/2024 · 20h00–21h30","Tâm sự cùng chị Phước Trần – Sức sống và năng lượng: Chinh phục mọi thử thách","Phước Trần – Founder of The Thrive Hub","Online","Tâm sự"],
+["02","2024","31/03/2024 · 20h00–21h30","Tâm sự cùng chị Phước Trần – Thất bại để thành công","Phước Trần – Founder of The Thrive Hub","Online","Tâm sự"],
+["01","2024","24/03/2024 · 20h00–21h00","Tâm sự cùng chị Phước Trần – Xác định mục tiêu","Thảo Phước – Founder of The Thrive Hub","Online","Tâm sự"]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const L=document.getElementById('list'),E=document.getElementById('empty'),Q=document.getElementById('q');
+let year='all',shown=[];
+function render(){
+  const q=Q.value.trim().toLowerCase();
+  shown=T.filter(t=>(year==='all'||t[1]===year)&&(!q||(t[3]+' '+t[4]+' '+t[6]).toLowerCase().includes(q)));
+  const ys=[...new Set(shown.map(t=>t[1]))];
+  L.innerHTML=ys.map(y=>{const it=shown.filter(t=>t[1]===y);return `<div class="yr"><h2>${esc(y)} <small>${it.length} events</small></h2><div class="grid-ts">${it.map(t=>`<button type="button" class="tsc" data-id="${esc(t[0])}"><div class="im"><img src="../assets/talkshow/ts-${esc(t[0])}.jpg" alt="Poster ${esc(t[3])}" loading="lazy"></div><div class="b"><span class="d">${esc(t[2])}</span><h3>${esc(t[3])}</h3><span class="s">${esc(t[4])}</span><span class="sr">${esc(t[6])}</span></div></button>`).join('')}</div></div>`}).join('');
+  E.style.display=shown.length?'none':'block';
+}
+document.querySelectorAll('.flt button').forEach(b=>b.addEventListener('click',()=>{year=b.dataset.y;document.querySelectorAll('.flt button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()}));
+Q.addEventListener('input',render);
+const D=document.getElementById('dlg');let cur=0;
+function show(i){cur=(i+shown.length)%shown.length;const t=shown[cur];const im=document.getElementById('di');im.src=`../assets/talkshow/ts-${t[0]}.jpg`;im.alt='Poster '+t[3];
+ document.getElementById('dd').textContent=t[2]+' · '+t[6];document.getElementById('dt').textContent=t[3];document.getElementById('ds').textContent=t[4];document.getElementById('dp').textContent=t[5];}
+L.addEventListener('click',e=>{const c=e.target.closest('.tsc');if(!c)return;show(shown.findIndex(t=>t[0]===c.dataset.id));try{D.showModal()}catch(_){D.setAttribute('open','')}});
+document.getElementById('dx').addEventListener('click',()=>D.close());
+document.getElementById('dprev').addEventListener('click',()=>show(cur-1));document.getElementById('dnext').addEventListener('click',()=>show(cur+1));
+D.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
+D.addEventListener('click',e=>{if(e.target===D)D.close()});
+render();
+}
+</script>
+</main>
+<footer class="site">
+  <div class="cols">
+    <div><img src="../assets/wordmark.png" alt="The Thrive Hub"><p>A consulting and professional development platform for the pharmaceutical &amp; healthcare industry – since 2023.</p></div>
+    <div><h4>Services</h4><a href="dao-tao.html">Training</a><a href="dao-tao.html#coaching">1:1 Coaching</a><a href="dao-tao.html#sms">SMS Certification</a><a href="doanh-nghiep.html">For Business</a><a href="sach.html">Books by Fiona Trần</a></div>
+    <div><h4>Community</h4><a href="cong-dong.html#m2m">M2M Summit</a><a href="cong-dong.html#awards">Thrive Awards</a><a href="talkshow.html">Talkshow library</a><a href="cong-dong.html#tang-sach">Books for universities</a><a href="diem-tin.html">News</a><a href="https://www.facebook.com/the.thrive.hub.2024">Facebook</a></div>
+    <div><h4>Contact</h4><p style="margin:0">info@TheThriveHubca.com<br>Hotline (Vietnam): 0394 306 014<br>Zalo/WhatsApp: +84 909 301 285<br>Canada: (647) 762-3012</p></div>
+  </div>
+  <div class="bot">© 2026 The Thrive Hub · Navigating Futures, Building Leaders.</div>
+</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>
