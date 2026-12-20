@@ -41,6 +41,8 @@
 .praise{display:grid;gap:16px;margin-top:18px}
 .praise blockquote{margin:0;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:18px 20px}
 .praise p{margin:0 0 10px;font-size:15px}.praise footer{font-weight:700;font-size:14px}.praise footer span{display:block;font-weight:400;color:var(--mute)}
+.aud{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0 16px}.aud>div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}.aud b{color:var(--ink)}.aud>div>b:first-child{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--goldtx);margin-bottom:6px}.aud p,.aud ul{margin:0;font-size:15px}.aud ul{padding-left:18px}.aud li{margin-bottom:4px}
+@media(max-width:700px){.aud{grid-template-columns:1fr}}
 .buy{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
 .price{font-size:15px;color:var(--mute);margin-top:18px;line-height:1.6}
 .qty{display:grid;gap:10px}.qty div{display:flex;align-items:center;gap:14px;justify-content:space-between;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
@@ -49,6 +51,18 @@
 .f .qty input{width:84px!important;flex:0 0 84px;margin:0;text-align:center}
 .total{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px}.total b{font-size:24px;color:var(--navy)}.total .err{width:100%;color:#c0392b;font-weight:600}
 @media(max-width:860px){.bh .wrap,.bk2{grid-template-columns:1fr}.bk2 .cv{position:static;max-width:320px}.toc{columns:1}}
+.why{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;margin-top:40px;align-items:start}
+.why>div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 28px;position:relative}
+.why .k{display:block;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--goldtx);margin-bottom:4px}
+.why h3{margin:0 0 12px}.why p{font-size:15.5px;line-height:1.7;margin:0 0 12px}
+.why .w1{border-top:4px solid var(--gold)}.why .w1:before{content:"“";position:absolute;right:22px;top:4px;font-size:84px;line-height:1;color:var(--gold);opacity:.35;font-weight:800}
+.why .belief{border-left:3px solid var(--gold);padding:4px 0 4px 14px;font-weight:600;color:var(--ink)}
+.why ul{margin:0 0 12px;padding-left:20px;font-size:15.5px;line-height:1.7}
+.why .sig{font-weight:800;color:var(--navy);margin-top:6px}.why .sig small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.why details summary{cursor:pointer;font-weight:700;color:var(--goldtx);list-style:none;margin:4px 0 12px}.why details summary::-webkit-details-marker{display:none}
+.why details summary:after{content:" ↓"}.why details[open] summary{display:none}
+.why .src{font-size:13px;color:var(--mute);font-style:italic}
+@media(max-width:860px){.why{grid-template-columns:1fr}}
 </style>
 <section class="hero band bh">
   <div class="wrap">
@@ -100,6 +114,38 @@
       <div class="buy"><a class="btn gold" href="#dat-sach" data-book="cam-nang">Đặt mua cuốn này</a><a class="btn ghost" href="cong-dong.html#tang-sach">Hành trình tặng sách cho các trường</a></div>
     </div>
   </div>
+  <div class="wrap why">
+    <div class="w1">
+      <span class="k">Từ tác giả</span>
+      <h3>Vì sao tôi viết cuốn sách này</h3>
+      <p>Trong nhiều năm làm nghề và đào tạo, rất nhiều học viên, sinh viên và các bạn trẻ đã tin tưởng chia sẻ với tôi những băn khoăn rất thật về nghề nghiệp: từ “em không biết mình hợp gì”, “em sợ chọn sai” cho đến “em đã đi làm rồi nhưng thấy mình đang đứng yên”.</p>
+      <p>Chính những cuộc trò chuyện đó đã thôi thúc tôi hệ thống lại những trải nghiệm, chắt lọc các bài học, và viết nên cuốn sách này như một bản đồ để phần nào giúp người đi sau bớt lạc hướng.</p>
+      <p>Tôi không viết cuốn sách này để dạy bạn phải đi theo một con đường cố định. Tôi viết để giúp bạn hiểu mình hơn, hiểu nghề hơn, và đưa ra lựa chọn tỉnh táo hơn. Nếu có một đoạn khiến bạn dừng lại suy nghĩ, một câu khiến bạn thấy đúng với bản thân mình, hay một chương giúp bạn tránh được một sai lầm không đáng có – thì với tôi, cuốn sách này đã hoàn thành sứ mệnh của nó.</p>
+      <p class="sig">Fiona Trần</p>
+    </div>
+    <div>
+      <span class="k">Trích sách</span>
+      <h3>Lời mở đầu</h3>
+      <p>Năm 2008, tôi tốt nghiệp Đại học Y Dược Thành phố Hồ Chí Minh, mang theo niềm háo hức và mơ ước của một sinh viên vừa hoàn thành năm năm đào tạo chính quy. Nhưng ngay khi bước chân vào công ty dược đầu tiên, tôi đã nhận thấy một thực tế đơn giản nhưng chẳng được ai nhắc đến: để bước đi vững vàng trong những năm đầu sự nghiệp, kiến thức chuyên môn là không đủ.</p>
+      <p>Mười tám năm qua, tôi đã đi qua gần như mọi “nấc thang” trong ngành dược: từ một nhân viên mới đầy bỡ ngỡ, đến người thực thi, rồi quản lý, và sau cùng là lãnh đạo. Những trải nghiệm đó không chỉ là con số, là thông tin đơn điệu trên CV, mà còn là những ngày tôi rèn giũa bản thân: cách giao tiếp, làm việc với khách hàng, vượt qua thách thức trong các buổi họp liên phòng ban, và cách giữ vững tinh thần trong những giai đoạn tưởng chừng sắp bỏ cuộc.</p>
+      <details>
+        <summary>Đọc tiếp lời mở đầu</summary>
+        <p>Trong hai năm qua, song song với hành trình làm nghề, tôi có cơ hội thực hiện hơn 1.300 giờ coaching, làm việc với hàng trăm sinh viên và người lao động đến từ nhiều lĩnh vực như sales, marketing, RA, R&amp;D, QA, QC, nhân viên nhà thuốc, quản lý chuỗi, dược sĩ lâm sàng tại bệnh viện, thậm chí cả các bác sĩ và nha sĩ. Những cuộc thảo luận ấy đi từ băn khoăn nhỏ nhất đến cả khúc mắc lớn nhất trong sự nghiệp. Càng nghe, tôi càng thấy rõ một điều: không có giáo trình cụ thể nào chỉ rõ cho ta cách bước đi từ năm nhất đến năm cuối đại học, và từ khi mới bắt đầu đi làm đến khi tạo được dấu ấn trong ngành.</p>
+        <p>Chúng ta bước vào ngành dược với kiến thức về thuốc, về hệ cơ quan, về bệnh học… nhưng lại thiếu bản đồ để hiểu:</p>
+        <ul>
+          <li>Mình phù hợp với con đường nào?</li>
+          <li>Cần chuẩn bị gì cho 1–3 năm đầu đi làm?</li>
+          <li>Vì sao có người thăng tiến rất nhanh, có người mãi đứng yên?</li>
+          <li>Làm cách nào để xây dựng dấu ấn sự nghiệp đủ mạnh trong những năm đầu tiên?</li>
+        </ul>
+        <p>Cuốn sách này ra đời để lấp đầy khoảng trống đó. Bạn sẽ không tìm thấy ở đây những lý thuyết khô khan hay những lời khuyên chung chung. Thay vào đó, là tư duy mà tôi tích lũy sau gần hai thập kỷ trong ngành; là những kỹ năng tôi đã chứng kiến, áp dụng, và truyền lại cho hàng trăm học viên; là những trải nghiệm thật, bao gồm cả những sai lầm tôi từng mắc phải, những điều chẳng ai nói cho bạn biết trên giảng đường; và cả những câu chuyện nội bộ ngành.</p>
+        <p>Tôi viết cuốn sách này với tư cách một người đi trước, khao khát trao lại ánh sáng trên con đường mình đã đi. Không phải muốn bạn đi giống tôi, mà để bạn đi nhanh hơn, vững hơn, và ý nghĩa hơn.</p>
+        <p>Tôi tin rằng, khi bạn đang cầm cuốn sách này trên tay, bạn nghiêm túc với tương lai của mình. Và tôi hy vọng, ở một khoảnh khắc nào đó trong hành trình nghề nghiệp, bạn sẽ mỉm cười và nói: “Em đã thấy điều mình đang tìm kiếm ngay từ những trang sách này.”</p>
+        <p class="sig">Tác giả<br>Fiona Trần</p>
+      </details>
+      <p class="src">Trích nguyên văn từ sách.</p>
+    </div>
+  </div>
 </section>
 
 <section class="band alt" id="leadership">
@@ -109,7 +155,12 @@
       <span class="status pre">Đặt trước · Dự kiến ra mắt 10/01/2027</span>
       <h2 style="margin-top:12px">Leadership in Commercial Transformation</h2>
       <p class="lede" style="margin-top:6px">A Practical Playbook for Building the Capabilities for Sustainable Growth</p>
-      <p>Sách tiếng Anh dành cho Giám đốc Thương mại, BU Head, lãnh đạo Sales &amp; Marketing, CEO và Country Manager – những người phải vừa đạt chỉ tiêu năm nay, vừa chuẩn bị tổ chức cho một tương lai khác.</p>
+      <h3 style="margin-top:18px">Cuốn sách dành cho ai?</h3>
+      <div class="aud">
+        <div><b>Đối tượng chính</b><p>Lãnh đạo thương mại – <b>Giám đốc Thương mại, Business Unit Head</b> và <b>lãnh đạo cấp cao Sales &amp; Marketing</b> – những người chịu trách nhiệm dẫn dắt thay đổi trong các tổ chức đã phát triển ổn định.</p></div>
+        <div><b>Cũng hữu ích cho</b><ul><li><b>CEO, Country Manager, General Manager</b> cần một ngôn ngữ chung về chuyển đổi</li><li><b>Nhà lãnh đạo kế cận</b></li><li><b>Chuyên gia phát triển năng lực lãnh đạo</b></li><li><b>Học viên chương trình MBA và Executive Education</b></li></ul></div>
+      </div>
+      <p>Sách viết bằng tiếng Anh, có thể đọc trọn vẹn theo thứ tự hoặc chọn từng chương theo nhu cầu của tổ chức và bản thân.</p>
       <p>Trung tâm của cuốn sách là <b>mô hình 5D</b> – Diagnose, Define, Design, Deploy, Drive – kết nối tham vọng chiến lược với thay đổi thực sự trong tổ chức, cùng bộ công cụ thực hành như Stakeholder Influence Map. AI được xem là chất xúc tác cho mọi giai đoạn.</p>
       <div class="facts">
         <div><b>Tác giả</b>Fiona Trần</div>
@@ -137,6 +188,31 @@
         <blockquote><p>“What I liked about her 5D framework is that it connects a growth plan with the work people actually do.”</p><footer>Trần Kim Hạnh<span>HR Director, Vinamilk · Former Regional HR Director, Abbott</span></footer></blockquote>
       </div>
       <div class="buy"><a class="btn gold" href="#dat-sach" data-book="leadership">Đặt trước ngay</a></div>
+    </div>
+  </div>
+  <div class="wrap why">
+    <div class="w1">
+      <span class="k">Từ tác giả</span>
+      <h3>Vì sao tôi viết cuốn sách này</h3>
+      <p>Suốt sự nghiệp trong lĩnh vực kinh doanh và marketing dược phẩm, tôi đã chứng kiến một kịch bản lặp lại dưới nhiều hình thức. Công ty thống nhất cần bước vào một thị trường hay một kênh mới, rồi vẫn vận hành y như trước. Sales và Marketing nghe cùng những ưu tiên nhưng mỗi bên hiểu một kiểu. Cơ chế thưởng và chỉ số đánh giá vẫn khuyến khích hành vi cũ, trong khi lãnh đạo nói về hành vi mới.</p>
+      <p>Chính tôi cũng từng ở trong những kịch bản đó. Nhìn lại, chiến lược hiếm khi là vấn đề chính. Câu hỏi khó hơn là tổ chức có thể thay đổi cách làm việc trong khi vẫn phải đạt kết quả kinh doanh của hôm nay hay không. Những trải nghiệm ấy dẫn tôi đến niềm tin cốt lõi của cuốn sách:</p>
+      <p class="belief">Chiến lược chuyển đổi có thể xác định tổ chức cần đi đến đâu, nhưng chính năng lực lãnh đạo quyết định tổ chức có xây dựng được tư duy, năng lực, mô hình vận hành và cách làm việc hằng ngày để đến được đích – và duy trì được tiến bộ – hay không.</p>
+      <p class="sig">Fiona Trần</p>
+    </div>
+    <div>
+      <span class="k">Trích sách</span>
+      <h3>Lời mở đầu: Khi tăng trưởng đòi hỏi một cách lãnh đạo khác</h3>
+      <p>Một số cuộc trao đổi quan trọng nhất trong sự nghiệp của tôi diễn ra trong những buổi họp kế hoạch mà trên giấy tờ, chẳng có gì sai cả. Các nhãn hàng đang tăng trưởng, khách hàng tin tưởng chúng tôi, và mô hình thương mại đã vận hành hiệu quả nhiều năm. Vậy mà khi cùng xem các con số, nhiều người trong chúng tôi có chung một cảm giác bất an: ba năm tới sẽ không giống ba năm vừa qua.</p>
+      <p>Những thời điểm như vậy khó chính vì không có khủng hoảng nào để chỉ ra. Điều làm nên thành công của tổ chức vẫn đang vận hành, chỉ là kém hiệu quả hơn một chút mỗi năm. Thị trường dịch chuyển, khách hàng kỳ vọng khác đi, kênh mới và công nghệ mới thay đổi cách các công ty cạnh tranh. Đến khi sự chững lại hiện rõ trong kết quả kinh doanh, những thói quen đằng sau nó thường đã ăn sâu.</p>
+      <details>
+        <summary>Đọc tiếp lời mở đầu</summary>
+        <p>Với lãnh đạo thương mại, đây là một bài toán cân bằng khó. Bạn vẫn phải đạt chỉ tiêu năm nay, đồng thời chuẩn bị cho tổ chức bước vào một tương lai chưa có hình hài rõ ràng. Viết ra chiến lược là phần dễ. Biến nó thành hiện thực nghĩa là đề nghị mọi người xem lại những giả định từng giúp họ thành công, đề nghị các phòng ban phối hợp theo cách chưa quen, và xây dựng những năng lực mà tổ chức chưa có.</p>
+        <p>Trí tuệ nhân tạo khiến thách thức này càng cấp bách. Trong vài năm tới, tôi cho rằng AI sẽ buộc nhiều công ty phải nghĩ lại toàn bộ mô hình thương mại. Dù vậy, những công ty hưởng lợi nhiều nhất sẽ không đơn giản là những công ty có công cụ tốt nhất, mà là những công ty có đội ngũ lãnh đạo biết gắn công nghệ mới với ưu tiên kinh doanh thực tế, và giúp con người xây dựng kỹ năng cùng khả năng phán đoán để sử dụng nó hiệu quả.</p>
+        <p>Dẫn dắt chuyển đổi thường có nghĩa là buông bỏ chính chuyên môn đã giúp bạn được thăng tiến, thuyết phục những người không báo cáo cho bạn, đặt câu hỏi với những cách làm mà người khác coi là đã ổn định, và ở lại trong những cuộc trao đổi mà phần lớn mọi người muốn né tránh. Thật khó để đề nghị tổ chức xem lại các giả định của mình nếu bạn chưa sẵn sàng xem lại giả định của chính bạn.</p>
+        <p>Tôi hy vọng cuốn sách giúp bạn tạm lùi lại, dù chỉ một chút, khỏi áp lực của quý hiện tại để nghĩ về tổ chức mà bạn đang xây dựng. Theo kinh nghiệm của tôi, tăng trưởng bền vững hiếm khi bắt đầu từ một chiến lược mới. Nó bắt đầu khi người lãnh đạo sẵn sàng thay đổi chính mình trước, và xây dựng một tổ chức có thể thay đổi cùng họ.</p>
+        <p class="sig">Fiona Trần</p>
+      </details>
+      <p class="src">Trích và dịch từ Lời mở đầu (Preface) của bản tiếng Anh.</p>
     </div>
   </div>
 </section>

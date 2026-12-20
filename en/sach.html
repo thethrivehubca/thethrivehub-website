@@ -41,6 +41,8 @@
 .praise{display:grid;gap:16px;margin-top:18px}
 .praise blockquote{margin:0;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:18px 20px}
 .praise p{margin:0 0 10px;font-size:15px}.praise footer{font-weight:700;font-size:14px}.praise footer span{display:block;font-weight:400;color:var(--mute)}
+.aud{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0 16px}.aud>div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}.aud b{color:var(--ink)}.aud>div>b:first-child{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--goldtx);margin-bottom:6px}.aud p,.aud ul{margin:0;font-size:15px}.aud ul{padding-left:18px}.aud li{margin-bottom:4px}
+@media(max-width:700px){.aud{grid-template-columns:1fr}}
 .buy{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
 .price{font-size:15px;color:var(--mute);margin-top:18px;line-height:1.6}
 .qty{display:grid;gap:10px}.qty div{display:flex;align-items:center;gap:14px;justify-content:space-between;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
@@ -49,6 +51,18 @@
 .f .qty input{width:84px!important;flex:0 0 84px;margin:0;text-align:center}
 .total{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px}.total b{font-size:24px;color:var(--navy)}.total .err{width:100%;color:#c0392b;font-weight:600}
 @media(max-width:860px){.bh .wrap,.bk2{grid-template-columns:1fr}.bk2 .cv{position:static;max-width:320px}.toc{columns:1}}
+.why{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;margin-top:40px;align-items:start}
+.why>div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 28px;position:relative}
+.why .k{display:block;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--goldtx);margin-bottom:4px}
+.why h3{margin:0 0 12px}.why p{font-size:15.5px;line-height:1.7;margin:0 0 12px}
+.why .w1{border-top:4px solid var(--gold)}.why .w1:before{content:"“";position:absolute;right:22px;top:4px;font-size:84px;line-height:1;color:var(--gold);opacity:.35;font-weight:800}
+.why .belief{border-left:3px solid var(--gold);padding:4px 0 4px 14px;font-weight:600;color:var(--ink)}
+.why ul{margin:0 0 12px;padding-left:20px;font-size:15.5px;line-height:1.7}
+.why .sig{font-weight:800;color:var(--navy);margin-top:6px}.why .sig small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.why details summary{cursor:pointer;font-weight:700;color:var(--goldtx);list-style:none;margin:4px 0 12px}.why details summary::-webkit-details-marker{display:none}
+.why details summary:after{content:" ↓"}.why details[open] summary{display:none}
+.why .src{font-size:13px;color:var(--mute);font-style:italic}
+@media(max-width:860px){.why{grid-template-columns:1fr}}
 </style>
 <section class="hero band bh">
   <div class="wrap">
@@ -100,6 +114,38 @@
       <div class="buy"><a class="btn gold" href="#dat-sach" data-book="cam-nang">Order this book</a><a class="btn ghost" href="cong-dong.html#tang-sach">Our book donations to universities</a></div>
     </div>
   </div>
+  <div class="wrap why">
+    <div class="w1">
+      <span class="k">From the author</span>
+      <h3>Why I wrote this book</h3>
+      <p>Over many years of working and teaching, students and young professionals have trusted me with very real worries about their careers: from “I don’t know what suits me” and “I’m afraid of choosing wrong” to “I’ve been working for a while, but I feel like I’m standing still.”</p>
+      <p>Those conversations pushed me to organize my experience, distil the lessons and write this book as a map to help those who come after lose their way a little less.</p>
+      <p>I didn’t write this book to tell you to follow one fixed path. I wrote it to help you understand yourself, understand the profession and make clearer choices. If one passage makes you stop and think, one sentence rings true for you, or one chapter helps you avoid a needless mistake, then this book has done its job.</p>
+      <p class="sig">Fiona Trần</p>
+    </div>
+    <div>
+      <span class="k">From the book</span>
+      <h3>Preface</h3>
+      <p>In 2008 I graduated from the University of Medicine and Pharmacy at Ho Chi Minh City, full of the excitement and dreams of a student who had just finished five years of formal training. But the moment I joined my first pharmaceutical company, I noticed a simple truth that nobody ever mentions: to find your footing in the first years of your career, professional knowledge is not enough.</p>
+      <p>Over the past eighteen years I have climbed almost every rung of the pharma ladder: from a bewildered new hire to someone who delivers, then a manager and finally a leader. Those years are more than numbers or dry lines on a CV. They were the days I spent sharpening myself: learning to communicate, to work with customers, to get through tough cross-functional meetings, and to keep going when I felt close to giving up.</p>
+      <details>
+        <summary>Read the full preface</summary>
+        <p>In the past two years, alongside my own work, I have done more than 1,300 hours of coaching with hundreds of students and professionals: people in sales, marketing, RA, R&amp;D, QA and QC, pharmacy staff, chain managers, hospital clinical pharmacists, even doctors and dentists. Our conversations ranged from the smallest worries to the biggest career dilemmas. The more I listened, the clearer one thing became: there is no handbook that shows you how to get from first year to final year of university, or from your first job to making your mark in the industry.</p>
+        <p>We enter pharma knowing about drugs, organ systems and diseases… but without a map to help us understand:</p>
+        <ul>
+          <li>Which path suits me?</li>
+          <li>What should I prepare for my first one to three years at work?</li>
+          <li>Why do some people move up fast while others stand still?</li>
+          <li>How do I make a strong enough mark in those first years?</li>
+        </ul>
+        <p>This book was written to fill that gap. You won’t find dry theory or generic advice here. Instead you’ll find the mindset I have built over nearly two decades in the industry; the skills I have seen, used and passed on to hundreds of learners; real experiences, including my own mistakes and the things nobody tells you in the lecture hall; and stories from inside the industry.</p>
+        <p>I wrote this book as someone who has walked the road ahead of you and wants to light it for those who follow. Not so that you walk the way I did, but so that you can go faster, steadier and with more meaning.</p>
+        <p>I believe that if you are holding this book, you take your future seriously. And I hope that at some point in your career you will smile and say: “I found what I was looking for right here in these pages.”</p>
+        <p class="sig">Fiona Trần</p>
+      </details>
+      <p class="src">Translated from the Vietnamese edition.</p>
+    </div>
+  </div>
 </section>
 
 <section class="band alt" id="leadership">
@@ -109,7 +155,12 @@
       <span class="status pre">Pre-order · Expected January 10, 2027</span>
       <h2 style="margin-top:12px">Leadership in Commercial Transformation</h2>
       <p class="lede" style="margin-top:6px">A Practical Playbook for Building the Capabilities for Sustainable Growth</p>
-      <p>Written for commercial directors, BU heads, senior sales and marketing leaders, CEOs and country managers – leaders who have to deliver this year’s numbers while preparing the organization for a different future.</p>
+      <h3 style="margin-top:18px">Who is this book for?</h3>
+      <div class="aud">
+        <div><b>Written primarily for</b><p>Commercial leaders – <b>Commercial Directors, Business Unit Heads</b> and <b>senior Sales and Marketing leaders</b> – who are responsible for leading change in established organizations.</p></div>
+        <div><b>Also useful for</b><ul><li><b>CEOs, Country Managers and General Managers</b> who need a shared language for transformation</li><li><b>Emerging leaders</b></li><li><b>Leadership development professionals</b></li><li><b>Participants in MBA and executive education programs</b></li></ul></div>
+      </div>
+      <p>Written in English, the book can be read cover to cover or dipped into chapter by chapter, depending on your organization’s needs or your own development.</p>
       <p>At its centre is the <b>5D Commercial Transformation Model</b> – Diagnose, Define, Design, Deploy, Drive – which connects strategic ambition with real organizational change, plus practical tools such as the Stakeholder Influence Map. AI is treated as an accelerator at every stage.</p>
       <div class="facts">
         <div><b>Author</b>Fiona Trần</div>
@@ -137,6 +188,31 @@
         <blockquote><p>“What I liked about her 5D framework is that it connects a growth plan with the work people actually do.”</p><footer>Trần Kim Hạnh<span>HR Director, Vinamilk · Former Regional HR Director, Abbott</span></footer></blockquote>
       </div>
       <div class="buy"><a class="btn gold" href="#dat-sach" data-book="leadership">Pre-order now</a></div>
+    </div>
+  </div>
+  <div class="wrap why">
+    <div class="w1">
+      <span class="k">From the author</span>
+      <h3>Why I wrote this book</h3>
+      <p>Throughout my career in pharmaceutical sales and marketing, I have watched this pattern repeat itself in different forms. A company agrees it needs to enter a new market or channel, then keeps running the business exactly as before. Sales and Marketing hear the same priorities and come away with different interpretations. Incentives and performance measures continue to reward old behaviors while leaders talk about new ones.</p>
+      <p>I have been part of some of these patterns myself. Looking back, the strategy was seldom the main problem. The harder question was whether the organization could change how it worked while still delivering the business it had today. Those experiences led to the belief at the core of this book:</p>
+      <p class="belief">A transformation strategy may define where an organization needs to go, but leadership determines whether it can develop the mindset, capabilities, operating models, and everyday practices needed to get there and sustain its progress.</p>
+      <p class="sig">Fiona Trần</p>
+    </div>
+    <div>
+      <span class="k">From the book</span>
+      <h3>Preface: When Growth Requires a Different Way of Leading</h3>
+      <p>Some of the most important conversations of my career took place in planning meetings where, on paper, nothing was wrong. The brands were performing, customers trusted us, and the commercial model had worked for years. Yet as we went through the numbers, many of us shared the same uneasy feeling: the next three years were not going to look like the last three.</p>
+      <p>Moments like this are hard precisely because there is no crisis to point to. What made the organization successful is still working, just a little less well each year. Markets move, customers expect different things, and new channels and technologies change how companies compete. By the time the slowdown shows up clearly in the results, the habits behind it are usually well established.</p>
+      <details>
+        <summary>Keep reading</summary>
+        <p>For commercial leaders, this creates a difficult balancing act. You still have to deliver this year’s numbers while preparing the organization for a future that does not yet have a clear shape. Writing that strategy down is the easier part. Making it real means asking people to question assumptions that have served them well, asking functions to work together in unfamiliar ways, and building capabilities the organization does not yet have.</p>
+        <p>Artificial intelligence makes this challenge more urgent. Over the next few years, I expect it to push many companies to rethink their commercial models altogether. Even so, the companies that benefit most will not simply be the ones with the best tools. They will be the ones whose leaders can link new technology to real business priorities and help their people build the skills and judgment to use it well.</p>
+        <p>Leading transformation often means letting go of the expertise that got you promoted, persuading people who do not report to you, questioning practices others consider settled, and staying in conversations most people would rather avoid. It is difficult to ask an organization to rethink its assumptions if you are not prepared to rethink your own.</p>
+        <p>My hope is that this book helps you step back, even briefly, from the pressure of the current quarter and think about the organization you are building. In my experience, sustainable growth rarely begins with a new strategy. It begins when leaders are willing to change themselves first, and to build an organization that can change with them.</p>
+        <p class="sig">Fiona Trần</p>
+      </details>
+      <p class="src">Excerpt from the Preface.</p>
     </div>
   </div>
 </section>
