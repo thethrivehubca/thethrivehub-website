@@ -16,7 +16,7 @@
   <nav class="nav" aria-label="Điều hướng chính">
     <a class="brand" href="index.html" aria-label="The Thrive Hub – Trang chủ"><img src="assets/wordmark.png" alt="The Thrive Hub"><i aria-hidden="true"></i><b>Navigating Futures, Building Leaders.</b></a>
     <button class="burger" id="burger" aria-label="Mở menu" aria-expanded="false" aria-controls="menu">☰</button>
-    <div class="menu" id="menu"><a href="diem-tin.html">Điểm tin</a><a href="cong-dong.html">Cộng đồng</a><a href="dao-tao.html">Đào tạo</a><a href="doanh-nghiep.html" aria-current="page">Doanh nghiệp</a><a href="dao-tao.html#coaching">Coaching</a><a href="dao-tao.html#sms">Chứng nhận SMS</a><a href="sach.html">Sách</a><a href="index.html#ve-chung-toi">Về chúng tôi</a><a href="index.html#lien-he">Liên hệ</a></div>
+    <div class="menu" id="menu"><a href="index.html#ve-chung-toi">Về chúng tôi</a><a href="diem-tin.html">Điểm tin</a><a href="cong-dong.html">Cộng đồng</a><a href="dao-tao.html">Đào tạo</a><a href="doanh-nghiep.html" aria-current="page">Doanh nghiệp</a><a href="dao-tao.html#coaching">Coaching</a><a href="dao-tao.html#sms">Chứng nhận SMS</a><a href="sach.html">Sách</a><a href="index.html#lien-he">Liên hệ</a></div>
     <div class="lang" role="group" aria-label="Ngôn ngữ / Language"><b aria-current="true">VI</b><a href="en/doanh-nghiep.html" hreflang="en" lang="en">EN</a></div>
     <a class="btn gold" href="#dat-lich">Đăng ký tư vấn</a>
   </nav>
@@ -107,7 +107,15 @@
 .cs .meta{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}
 .cs .meta span{border:1px solid #ffffff55;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600;color:#fff}
 .cs p,.cs li{color:#d3e0ec}.cs ul{padding-left:20px;margin:12px 0 0}.cs li{margin-bottom:8px}.cs b{color:#fff}
-.cs .stat{display:flex;gap:26px;margin-top:20px}.cs .stat b{display:block;font-size:34px;color:var(--gold);line-height:1.1}.cs .stat small{color:#c4d3e2;font-size:14px}
+.cs .stat{display:flex;flex-wrap:wrap;gap:14px 30px;margin-top:22px}
+.cs .ins{margin-top:14px;font-style:italic;border-left:3px solid var(--gold);padding-left:12px}
+.cs .bh{color:#fff;font-size:16px;margin:24px 0 10px}
+.bars{list-style:none;padding:0!important;margin:0!important;display:grid;gap:8px}
+.bars li{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 42px;gap:10px;align-items:center;margin:0!important;font-size:14px}
+.bars i{display:block;height:10px;border-radius:6px;background:linear-gradient(90deg,var(--gold) var(--w),#ffffff1f var(--w))}
+.bars b{font-size:14px!important;color:var(--gold)!important;display:inline!important}
+.cs .rp{margin-top:20px;color:#fff;border-color:#ffffff66;background:transparent}.cs .rp:hover{background:#ffffff1a}
+@media(max-width:560px){.bars li{grid-template-columns:1fr 42px}.bars i{grid-column:1/-1;grid-row:2}}.cs .stat b{display:block;font-size:34px;color:var(--gold);line-height:1.1}.cs .stat small{color:#c4d3e2;font-size:14px}
 .tg2{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:110px;gap:10px}
 .tg2 button{border:0;padding:0;border-radius:14px;overflow:hidden;cursor:zoom-in;background:#ffffff14;grid-column:span 2;grid-row:span 2}
 .tg2 img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}.tg2 button:hover img{transform:scale(1.04)}
@@ -129,7 +137,18 @@ dialog.lb img{max-width:94vw;max-height:88vh;border-radius:12px;display:block}
           <li><b>Thấu hiểu khách hàng qua DISC:</b> nhận diện 4 nhóm tính cách – Dominance, Influence, Steadiness, Compliance – để điều chỉnh cách tiếp cận và giao tiếp.</li>
           <li>Học qua hoạt động nhóm, bộ thẻ DISC, tài liệu biên soạn riêng cho doanh nghiệp; trao chứng nhận cuối chương trình.</li>
         </ul>
-        <div class="stat"><div><b>75%</b><small>phản hồi đến từ anh chị có trên 5 năm kinh nghiệm</small></div></div>
+        <div class="stat"><div><b>4.95/5</b><small>hài lòng về nội dung</small></div><div><b>5/5</b><small>hài lòng về tổ chức</small></div><div><b>75%</b><small>học viên có thâm niên trên 5 năm</small></div></div>
+        <p class="ins">Nội dung vẫn được đánh giá cao bởi nhóm nhiều kinh nghiệm – dấu hiệu chương trình mang lại giá trị mới, không chỉ ôn lại kiến thức cũ.</p>
+        <h3 class="bh">Học viên nhắc đến nhiều nhất trong phản hồi</h3>
+        <ul class="bars">
+          <li><span>Mô hình tính cách DISC</span><i style="--w:50%"></i><b>50%</b></li>
+          <li><span>Thấu hiểu bản thân, người khác &amp; giao tiếp</span><i style="--w:25%"></i><b>25%</b></li>
+          <li><span>Kỹ năng &amp; quy trình bán hàng, trình dược</span><i style="--w:20%"></i><b>20%</b></li>
+          <li><span>FAB / FBM</span><i style="--w:15%"></i><b>15%</b></li>
+          <li><span>Xử lý tình huống / vấn đề của khách hàng</span><i style="--w:10%"></i><b>10%</b></li>
+          <li><span>Phát triển bản thân / kiểm soát cảm xúc</span><i style="--w:10%"></i><b>10%</b></li>
+        </ul>
+        <button type="button" class="btn ghost rp" data-img="assets/torrent/bao-cao.jpg" data-alt="Báo cáo phản hồi chương trình đào tạo Torrent Pharma">Xem báo cáo phản hồi →</button>
       </div>
       <div class="tg2" id="tg2">
         <button class="a" type="button"><img src="assets/torrent/chung-nhan.jpg" alt="Học viên Torrent Pharma nhận chứng nhận cuối chương trình" loading="lazy"></button>
@@ -143,10 +162,47 @@ dialog.lb img{max-width:94vw;max-height:88vh;border-radius:12px;display:block}
     </div>
   </div>
 </section>
+<style>
+.ir{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center;margin-top:26px}
+.ir .big{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}.ir .big b{font-size:56px;line-height:1;color:var(--goldtx)}.ir .big span{font-weight:600}
+.ir .split{font-size:14px;color:var(--mute);margin:8px 0 18px}
+.kf{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.kf li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.kf b{font-size:28px;color:var(--ink)}
+.ir .qt{margin-top:18px;font-size:18px;font-weight:700;color:var(--ink)}
+.ir .src{font-size:13px;color:var(--mute);margin-top:6px}
+.ir button.rimg{border:1px solid var(--line);padding:0;border-radius:16px;overflow:hidden;cursor:zoom-in;background:#fff;display:block;width:100%;box-shadow:0 10px 30px #14273d1a}
+.ir button.rimg img{width:100%;display:block}
+.chips2{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}.chips2 span{border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px;background:var(--card)}
+@media(max-width:860px){.ir{grid-template-columns:1fr}}
+</style>
+<section class="band alt" id="ket-qua-2026">
+  <div class="wrap">
+    <span class="tag">Hiệu quả sau đào tạo · Tháng 01/2026</span>
+    <h2>Chuỗi đào tạo Commercial đầu năm 2026: học xong là áp dụng được</h2>
+    <p class="lede">Triển khai cùng các đối tác chiến lược trong tháng 01/2026 cho đội ngũ Commercial của các công ty Dược – thiết kế theo bối cảnh thật của doanh nghiệp, gắn chặt Sales – Marketing – Chiến lược.</p>
+    <div class="chips2"><span>5 lớp kỹ năng bán hàng Bắc – Trung – Nam</span><span>3 khoá Marketing cho đội ngũ marketing &amp; quản lý</span><span>116 học viên tham gia khảo sát</span></div>
+    <div class="ir">
+      <div>
+        <div class="big"><b>97.2%</b><span>học viên đánh giá khả năng áp dụng vào công việc ở mức cao – rất cao</span></div>
+        <p class="split">59.6% rất cao · 37.6% cao</p>
+        <ul class="kf">
+          <li><b>94%</b><span>nhận thấy nội dung sát với thực tế ngành Dược</span></li>
+          <li><b>93%</b><span>đánh giá kỹ thuật bán hàng dễ hiểu và dễ áp dụng</span></li>
+          <li><b>90%</b><span>cho rằng các tình huống phù hợp với thực tế công việc</span></li>
+        </ul>
+        <p class="qt">“Training is how strategy becomes reality.”</p>
+        <p class="src">Nguồn: khảo sát đánh giá mức độ áp dụng sau khoá học, 116 học viên – The Thrive Hub.</p>
+      </div>
+      <button type="button" class="rimg rp" data-img="assets/bao-cao-2026-01.jpg" data-alt="Post-training impact assessment – Commercial Capability Development Program"><img src="assets/bao-cao-2026-01.jpg" alt="Báo cáo đánh giá hiệu quả sau đào tạo – chuỗi đào tạo tháng 01/2026" loading="lazy"></button>
+    </div>
+  </div>
+</section>
 <dialog class="lb" id="lb" aria-label="Ảnh lớn"><img alt=""></dialog>
 <script>
 {const L=document.getElementById('lb'),I=L.querySelector('img');
 document.getElementById('tg2').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const s=b.querySelector('img');I.src=s.src;I.alt=s.alt;L.showModal()});
+document.querySelectorAll('.rp').forEach(b=>b.addEventListener('click',()=>{I.src=b.dataset.img;I.alt=b.dataset.alt;L.showModal()}));
 L.addEventListener('click',()=>L.close());}
 </script>
 

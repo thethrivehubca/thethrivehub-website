@@ -16,7 +16,7 @@
   <nav class="nav" aria-label="Main navigation">
     <a class="brand" href="index.html" aria-label="The Thrive Hub – Home"><img src="../assets/wordmark.png" alt="The Thrive Hub"><i aria-hidden="true"></i><b>Navigating Futures, Building Leaders.</b></a>
     <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
-    <div class="menu" id="menu"><a href="diem-tin.html">News</a><a href="cong-dong.html">Community</a><a href="dao-tao.html">Training</a><a href="doanh-nghiep.html" aria-current="page">For Business</a><a href="dao-tao.html#coaching">Coaching</a><a href="dao-tao.html#sms">SMS Certification</a><a href="sach.html">Books</a><a href="index.html#ve-chung-toi">About</a><a href="index.html#lien-he">Contact</a></div>
+    <div class="menu" id="menu"><a href="index.html#ve-chung-toi">About</a><a href="diem-tin.html">News</a><a href="cong-dong.html">Community</a><a href="dao-tao.html">Training</a><a href="doanh-nghiep.html" aria-current="page">For Business</a><a href="dao-tao.html#coaching">Coaching</a><a href="dao-tao.html#sms">SMS Certification</a><a href="sach.html">Books</a><a href="index.html#lien-he">Contact</a></div>
     <div class="lang" role="group" aria-label="Ngôn ngữ / Language"><a href="../doanh-nghiep.html" hreflang="vi" lang="vi">VI</a><b aria-current="true">EN</b></div>
     <a class="btn gold" href="#dat-lich">Book a consultation</a>
   </nav>
@@ -107,7 +107,15 @@
 .cs .meta{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}
 .cs .meta span{border:1px solid #ffffff55;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600;color:#fff}
 .cs p,.cs li{color:#d3e0ec}.cs ul{padding-left:20px;margin:12px 0 0}.cs li{margin-bottom:8px}.cs b{color:#fff}
-.cs .stat{display:flex;gap:26px;margin-top:20px}.cs .stat b{display:block;font-size:34px;color:var(--gold);line-height:1.1}.cs .stat small{color:#c4d3e2;font-size:14px}
+.cs .stat{display:flex;flex-wrap:wrap;gap:14px 30px;margin-top:22px}
+.cs .ins{margin-top:14px;font-style:italic;border-left:3px solid var(--gold);padding-left:12px}
+.cs .bh{color:#fff;font-size:16px;margin:24px 0 10px}
+.bars{list-style:none;padding:0!important;margin:0!important;display:grid;gap:8px}
+.bars li{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 42px;gap:10px;align-items:center;margin:0!important;font-size:14px}
+.bars i{display:block;height:10px;border-radius:6px;background:linear-gradient(90deg,var(--gold) var(--w),#ffffff1f var(--w))}
+.bars b{font-size:14px!important;color:var(--gold)!important;display:inline!important}
+.cs .rp{margin-top:20px;color:#fff;border-color:#ffffff66;background:transparent}.cs .rp:hover{background:#ffffff1a}
+@media(max-width:560px){.bars li{grid-template-columns:1fr 42px}.bars i{grid-column:1/-1;grid-row:2}}.cs .stat b{display:block;font-size:34px;color:var(--gold);line-height:1.1}.cs .stat small{color:#c4d3e2;font-size:14px}
 .tg2{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:110px;gap:10px}
 .tg2 button{border:0;padding:0;border-radius:14px;overflow:hidden;cursor:zoom-in;background:#ffffff14;grid-column:span 2;grid-row:span 2}
 .tg2 img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}.tg2 button:hover img{transform:scale(1.04)}
@@ -129,7 +137,18 @@ dialog.lb img{max-width:94vw;max-height:88vh;border-radius:12px;display:block}
           <li><b>Understanding customers with DISC:</b> recognizing the four personality styles – Dominance, Influence, Steadiness, Compliance – to adapt how you approach and communicate.</li>
           <li>Hands-on group activities, DISC card sets and a workbook written for the client; certificates awarded at the end.</li>
         </ul>
-        <div class="stat"><div><b>75%</b><small>of feedback came from reps with 5+ years of experience</small></div></div>
+        <div class="stat"><div><b>4.95/5</b><small>satisfaction with content</small></div><div><b>5/5</b><small>satisfaction with organization</small></div><div><b>75%</b><small>of participants with 5+ years’ experience</small></div></div>
+        <p class="ins">Rated highly even by the most experienced reps – a sign the program brought new value rather than revisiting what they already knew.</p>
+        <h3 class="bh">What participants mentioned most in their feedback</h3>
+        <ul class="bars">
+          <li><span>The DISC personality model</span><i style="--w:50%"></i><b>50%</b></li>
+          <li><span>Understanding self, others &amp; communication</span><i style="--w:25%"></i><b>25%</b></li>
+          <li><span>Selling &amp; detailing skills and process</span><i style="--w:20%"></i><b>20%</b></li>
+          <li><span>FAB / FBM</span><i style="--w:15%"></i><b>15%</b></li>
+          <li><span>Handling customer situations and objections</span><i style="--w:10%"></i><b>10%</b></li>
+          <li><span>Self-development / managing emotions</span><i style="--w:10%"></i><b>10%</b></li>
+        </ul>
+        <button type="button" class="btn ghost rp" data-img="../assets/torrent/bao-cao.jpg" data-alt="Torrent Pharma training feedback report">View the feedback report →</button>
       </div>
       <div class="tg2" id="tg2">
         <button class="a" type="button"><img src="../assets/torrent/chung-nhan.jpg" alt="Torrent Pharma participants with their certificates" loading="lazy"></button>
@@ -143,10 +162,47 @@ dialog.lb img{max-width:94vw;max-height:88vh;border-radius:12px;display:block}
     </div>
   </div>
 </section>
+<style>
+.ir{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center;margin-top:26px}
+.ir .big{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}.ir .big b{font-size:56px;line-height:1;color:var(--goldtx)}.ir .big span{font-weight:600}
+.ir .split{font-size:14px;color:var(--mute);margin:8px 0 18px}
+.kf{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.kf li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.kf b{font-size:28px;color:var(--ink)}
+.ir .qt{margin-top:18px;font-size:18px;font-weight:700;color:var(--ink)}
+.ir .src{font-size:13px;color:var(--mute);margin-top:6px}
+.ir button.rimg{border:1px solid var(--line);padding:0;border-radius:16px;overflow:hidden;cursor:zoom-in;background:#fff;display:block;width:100%;box-shadow:0 10px 30px #14273d1a}
+.ir button.rimg img{width:100%;display:block}
+.chips2{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}.chips2 span{border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px;background:var(--card)}
+@media(max-width:860px){.ir{grid-template-columns:1fr}}
+</style>
+<section class="band alt" id="ket-qua-2026">
+  <div class="wrap">
+    <span class="tag">Post-training impact · January 2026</span>
+    <h2>Our early-2026 commercial training series: learned and put to work</h2>
+    <p class="lede">Delivered with strategic partners in January 2026 for the commercial teams of pharma companies – designed around each company’s real context, tying sales, marketing and strategy together.</p>
+    <div class="chips2"><span>5 selling-skills classes across North, Central and South Vietnam</span><span>3 marketing courses for marketing teams &amp; managers</span><span>116 participants surveyed</span></div>
+    <div class="ir">
+      <div>
+        <div class="big"><b>97.2%</b><span>of participants rated how well they could apply it at work as high to very high</span></div>
+        <p class="split">59.6% very high · 37.6% high</p>
+        <ul class="kf">
+          <li><b>94%</b><span>found the content closely matched how pharma works</span></li>
+          <li><b>93%</b><span>found the selling techniques easy to understand and apply</span></li>
+          <li><b>90%</b><span>said the case situations matched their real work</span></li>
+        </ul>
+        <p class="qt">“Training is how strategy becomes reality.”</p>
+        <p class="src">Source: post-training application survey of 116 participants – The Thrive Hub.</p>
+      </div>
+      <button type="button" class="rimg rp" data-img="../assets/bao-cao-2026-01.jpg" data-alt="Post-training impact assessment – Commercial Capability Development Program"><img src="../assets/bao-cao-2026-01.jpg" alt="Post-training impact assessment – January 2026 series" loading="lazy"></button>
+    </div>
+  </div>
+</section>
 <dialog class="lb" id="lb" aria-label="Enlarged photo"><img alt=""></dialog>
 <script>
 {const L=document.getElementById('lb'),I=L.querySelector('img');
 document.getElementById('tg2').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const s=b.querySelector('img');I.src=s.src;I.alt=s.alt;L.showModal()});
+document.querySelectorAll('.rp').forEach(b=>b.addEventListener('click',()=>{I.src=b.dataset.img;I.alt=b.dataset.alt;L.showModal()}));
 L.addEventListener('click',()=>L.close());}
 </script>
 
