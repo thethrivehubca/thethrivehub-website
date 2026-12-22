@@ -83,13 +83,90 @@
 </section>
 
 <section class="band" id="leadership">
-  <div class="wrap bk2">
-    <div class="cv"><img src="assets/sach-leadership.jpg" alt="Bìa sách Leadership in Commercial Transformation của Fiona Trần"></div>
-    <div>
-      <span class="status pre">Đặt trước · Dự kiến ra mắt 10/01/2027</span>
-      <h2 style="margin-top:12px">Leadership in Commercial Transformation</h2>
-      <p class="lede" style="margin-top:6px">A Practical Playbook for Building the Capabilities for Sustainable Growth</p>
-      <h3 style="margin-top:18px">Cuốn sách dành cho ai?</h3>
+  <style>
+  .lh{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:44px;align-items:center}
+  .lh .cv img{width:100%;border-radius:12px;box-shadow:0 22px 50px #14273d55}
+  .lh .hook{font-size:19px;line-height:1.55;margin:14px 0 0;color:var(--ink)}
+  .lh .hook b{color:var(--goldtx)}
+  .kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:22px 0}
+  .kp div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 10px;text-align:center}
+  .kp b{display:block;font-size:28px;line-height:1.1;color:var(--goldtx)}.kp small{font-size:13px;color:var(--mute)}
+  .lh .cta2{display:flex;flex-wrap:wrap;gap:10px}
+  .lsec{margin-top:46px}.lsec>h3{font-size:22px;margin:0 0 6px}.lsec>.sl{color:var(--mute);margin:0 0 16px}
+  .gn{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+  .gn div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;font-weight:600;line-height:1.45}
+  .gn i{font-style:normal;display:flex;width:38px;height:38px;border-radius:12px;align-items:center;justify-content:center;background:light-dark(#fff4cc,#3a3214);font-size:20px;margin-bottom:10px}
+  .d5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border-radius:18px;overflow:hidden;box-shadow:0 12px 30px #14273d22}
+  .d5 div{padding:18px 16px;color:#fff;position:relative}
+  .d5 div:nth-child(1){background:#14273d}.d5 div:nth-child(2){background:#1d3a5c}.d5 div:nth-child(3){background:#27507d}.d5 div:nth-child(4){background:#9a7414}.d5 div:nth-child(5){background:#c9971c}
+  .d5 b{display:block;font-size:34px;line-height:1;opacity:.35}.d5 strong{display:block;font-size:18px;margin:6px 0 4px}.d5 span{font-size:14px;opacity:.9;line-height:1.4;display:block}
+  .d5n{margin-top:12px;font-size:14px;color:var(--mute)}
+  .pc{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(300px,1fr);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+  .pc blockquote{scroll-snap-align:start;margin:0;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:16px;padding:20px;display:flex;flex-direction:column;justify-content:space-between}
+  .pc p{margin:0 0 14px;font-size:16px;line-height:1.55;font-weight:500}.pc footer{font-weight:700;font-size:14px}.pc footer span{display:block;font-weight:400;color:var(--mute);font-size:13px}
+  .who2{display:flex;flex-wrap:wrap;gap:8px}.who2 span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600}.who2 span.m{border-color:var(--gold);background:light-dark(#fff8e1,#3a3214)}
+  details.more{margin-top:14px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+  details.more>summary{cursor:pointer;padding:14px 18px;font-weight:700;list-style:none;display:flex;justify-content:space-between;align-items:center}
+  details.more>summary::after{content:"+";font-size:22px;color:var(--goldtx)}details.more[open]>summary::after{content:"–"}
+  details.more>div{padding:0 18px 18px}
+  .sw{display:none}
+  @media(max-width:860px){.sw{display:block}.lh{grid-template-columns:1fr;gap:22px}.lh .cv{max-width:240px;margin:0 auto}.lh h2{font-size:28px}.lh .hook{font-size:17px}
+   .kp{grid-template-columns:repeat(2,minmax(0,1fr))}.gn{grid-template-columns:1fr 1fr}
+   .d5{grid-template-columns:1fr}.d5 div{display:grid;grid-template-columns:48px 1fr;column-gap:10px;padding:14px 16px}.d5 b{grid-row:span 2;font-size:30px;align-self:center}.d5 strong{margin:0}
+   .pc{grid-auto-columns:86%}}
+  @media(max-width:520px){.gn{grid-template-columns:1fr}.gn div{display:flex;gap:12px;align-items:center;padding:12px 14px}.gn i{margin:0;flex:none}}
+  </style>
+  <div class="wrap">
+    <div class="lh">
+      <div class="cv"><img src="assets/sach-leadership.jpg" alt="Bìa sách Leadership in Commercial Transformation của Fiona Trần"></div>
+      <div>
+        <span class="status pre">Đặt trước · Dự kiến ra mắt 10/01/2027</span>
+        <h2 style="margin-top:12px">Leadership in Commercial Transformation</h2>
+        <p class="lede" style="margin-top:6px">A Practical Playbook for Building the Capabilities for Sustainable Growth</p>
+        <p class="hook">Chiến lược cho biết tổ chức cần đi đâu – <b>năng lực lãnh đạo quyết định tổ chức có đến được hay không</b>. Một playbook thực chiến cho người dẫn dắt chuyển đổi thương mại trong ngành Dược &amp; Healthcare.</p>
+        <div class="kp">
+          <div><b>5D</b><small>mô hình chuyển đổi</small></div>
+          <div><b>20</b><small>chương thực chiến</small></div>
+          <div><b>5</b><small>playbook theo chức năng</small></div>
+          <div><b>288</b><small>trang · Tiếng Anh</small></div>
+        </div>
+        <div class="cta2"><a class="btn gold" href="#dat-sach" data-book="leadership">Đặt trước ngay</a><a class="btn ghost" href="#l-noi-dung">Xem mục lục</a></div>
+      </div>
+    </div>
+
+    <div class="lsec">
+      <h3>Bạn sẽ làm được gì sau cuốn sách</h3>
+      <div class="gn">
+        <div><i>🎯</i>Biến định hướng chiến lược thành ưu tiên và hành động cụ thể cho đội</div>
+        <div><i>🤝</i>Tạo ảnh hưởng khi không có quyền quyết định</div>
+        <div><i>💬</i>Dẫn dắt những cuộc trao đổi khó khi đội ngũ e ngại thay đổi</div>
+        <div><i>🚀</i>Chuẩn bị năng lực để bước lên vai trò lãnh đạo cấp cao</div>
+      </div>
+    </div>
+
+    <div class="lsec">
+      <h3>Trái tim của cuốn sách: mô hình 5D</h3>
+      <p class="sl">Kết nối tham vọng chiến lược với thay đổi thực sự trong tổ chức.</p>
+      <div class="d5">
+        <div><b>1</b><strong>Diagnose</strong><span>Nhìn đúng vấn đề trước khi hành động</span></div>
+        <div><b>2</b><strong>Define</strong><span>Xác định rõ đích đến của chuyển đổi</span></div>
+        <div><b>3</b><strong>Design</strong><span>Thiết kế lộ trình, năng lực và mô hình vận hành</span></div>
+        <div><b>4</b><strong>Deploy</strong><span>Triển khai cùng đội ngũ và các bên liên quan</span></div>
+        <div><b>5</b><strong>Drive</strong><span>Duy trì đà thay đổi và tạo kết quả bền vững</span></div>
+      </div>
+      <p class="d5n">Kèm bộ công cụ thực hành như Stakeholder Influence Map · AI là chất xúc tác cho mọi giai đoạn.</p>
+    </div>
+
+    <div class="lsec">
+      <h3>Các nhà lãnh đạo nói gì</h3>
+      <p class="sl sw">Vuốt ngang để xem thêm →</p>
+      <div class="pc"><blockquote><p>“The book brings these elements into a clear, structured, and practical framework that helps leaders understand how to build the capabilities needed to drive and sustain meaningful business transformation.”</p><footer>Tran Nguyen (Nguyễn Phụng Trân)<span>Lecturer, McDougall Faculty of Business, UPEI, Canada · Former Managing Director, Constantia Vietnam</span></footer></blockquote><blockquote><p>“What I liked most is that it is practical. It doesn’t just talk about ideas. It gives you tools you can actually use.”</p><footer>Dr. Siddhartha Pappala<span>Associate Director, Financial Services Advisory, KPMG India</span></footer></blockquote><blockquote><p>“What I liked about her 5D framework is that it connects a growth plan with the work people actually do.”</p><footer>Trần Kim Hạnh<span>HR Director, Vinamilk · Former Regional HR Director, Abbott</span></footer></blockquote></div>
+    </div>
+
+    <div class="lsec">
+      <h3>Cuốn sách dành cho ai?</h3>
+      <div class="who2"><span class="m">Quản lý cấp trung khối Thương mại</span><span class="m">Lãnh đạo cấp cao Sales &amp; Marketing</span><span class="m">Học viên MBA / Executive Education</span><span>CEO · Country Manager · GM</span><span>Nhà lãnh đạo kế cận</span><span>Chuyên gia phát triển lãnh đạo</span></div>
+      <details class="more"><summary>Xem chi tiết từng nhóm đối tượng</summary><div>
       <div class="aud">
         <div class="main"><b>Đối tượng chính: Quản lý cấp trung &amp; lãnh đạo khối Thương mại, học viên MBA / Executive Education</b>
           <p><b>Quản lý Sales vùng/khu vực, Quản lý kênh, Trưởng nhóm Key Account, Product/Brand Manager, Marketing Manager, Trade Marketing Manager</b> – những người đứng giữa chiến lược và đội ngũ. Chiến lược được quyết ở cấp trên, nhưng thay đổi có thật sự xảy ra hay không lại phụ thuộc vào cách bạn dẫn dắt đội ngũ mỗi ngày.</p>
@@ -102,15 +179,8 @@
           <div class="sub"><p><b>Lãnh đạo cấp cao</b> – Giám đốc Thương mại, Business Unit Head, lãnh đạo Sales &amp; Marketing: dùng mô hình 5D để thiết kế lộ trình chuyển đổi và tạo ngôn ngữ chung với đội ngũ quản lý.</p><p><b>Học viên MBA và Executive Education</b> – một “practical playbook” gắn lý thuyết lãnh đạo chuyển đổi với tình huống thực tế trong ngành Dược và Healthcare.</p></div></div>
         <div><b>Cũng hữu ích cho</b><ul><li><b>CEO, Country Manager, General Manager</b></li><li><b>Nhà lãnh đạo kế cận</b></li><li><b>Chuyên gia phát triển năng lực lãnh đạo</b></li></ul></div>
       </div>
-      <p>Sách viết bằng tiếng Anh, có thể đọc trọn vẹn theo thứ tự hoặc chọn từng chương theo nhu cầu của tổ chức và bản thân.</p>
-      <p>Trung tâm của cuốn sách là <b>mô hình 5D</b> – Diagnose, Define, Design, Deploy, Drive – kết nối tham vọng chiến lược với thay đổi thực sự trong tổ chức, cùng bộ công cụ thực hành như Stakeholder Influence Map. AI được xem là chất xúc tác cho mọi giai đoạn.</p>
-      <div class="facts">
-        <div><b>Tác giả</b>Fiona Trần</div>
-        <div><b>Nhà xuất bản</b>NXB Thế Giới</div>
-        <div><b>Số trang · Khổ</b>288 trang · 15,5 × 24 cm · Tiếng Anh</div>
-        <div><b>ISBN</b>978-632-02-1719-9</div>
-      </div>
-      <h3>Nội dung: 5 phần, 20 chương</h3>
+      </div></details>
+      <details class="more" id="l-noi-dung"><summary>Mục lục: 5 phần, 20 chương</summary><div>
       <ul class="toc">
         <li class="pt">Part I · Why Commercial Transformation?</li>
         <li>When Success Becomes the Problem</li><li>Strategy Is Not Transformation</li><li>The Commercial Transformation Leader</li>
@@ -123,21 +193,44 @@
         <li class="pt">Part V · The Playbook</li>
         <li>Marketing · Sales · Customer Experience</li><li>Digital, Data &amp; AI · Breaking the Functional Silos</li>
       </ul>
-      <h3 style="margin-top:26px">Nhận xét từ các nhà lãnh đạo</h3>
-      <div class="praise">
-        <blockquote><p>“The book brings these elements into a clear, structured, and practical framework that helps leaders understand how to build the capabilities needed to drive and sustain meaningful business transformation.”</p><footer>Tran Nguyen (Nguyễn Phụng Trân)<span>Lecturer, McDougall Faculty of Business, UPEI, Canada · Former Managing Director, Constantia Vietnam</span></footer></blockquote>
-        <blockquote><p>“What I liked most is that it is practical. It doesn’t just talk about ideas. It gives you tools you can actually use.”</p><footer>Dr. Siddhartha Pappala<span>Associate Director, Financial Services Advisory, KPMG India</span></footer></blockquote>
-        <blockquote><p>“What I liked about her 5D framework is that it connects a growth plan with the work people actually do.”</p><footer>Trần Kim Hạnh<span>HR Director, Vinamilk · Former Regional HR Director, Abbott</span></footer></blockquote>
+      </div></details>
+      <details class="more"><summary>Thông tin sách</summary><div class="bk2">
+      <div class="facts">
+        <div><b>Tác giả</b>Fiona Trần</div>
+        <div><b>Nhà xuất bản</b>NXB Thế Giới</div>
+        <div><b>Số trang · Khổ</b>288 trang · 15,5 × 24 cm · Tiếng Anh</div>
+        <div><b>ISBN</b>978-632-02-1719-9</div>
       </div>
-      <div class="buy"><a class="btn gold" href="#dat-sach" data-book="leadership">Đặt trước ngay</a></div>
+      <p style="margin:0">Sách viết bằng tiếng Anh, có thể đọc trọn vẹn theo thứ tự hoặc chọn từng chương theo nhu cầu của tổ chức và bản thân.</p>
+      </div></details>
     </div>
+    <style>
+    .lrv{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:30px;align-items:center;margin-top:46px;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+    .lrv button{border:0;padding:0;cursor:zoom-in;display:block;height:100%}.lrv img{width:100%;height:100%;object-fit:cover;display:block}
+    .lrv .t{padding:28px 30px 28px 0}.lrv .k{color:var(--goldtx);font-weight:700;font-size:13px;letter-spacing:.05em}
+    .lrv blockquote{margin:12px 0 16px;font-size:16px;line-height:1.65;border-left:3px solid var(--gold);padding-left:16px}
+    .lrv blockquote p{margin:0 0 10px}.lrv b{display:block}.lrv small{color:var(--mute)}
+    @media(max-width:860px){.lrv{grid-template-columns:1fr}.lrv .t{padding:0 22px 24px}}
+    </style>
+    <div class="lrv">
+      <button type="button" id="lrvb"><img src="assets/review/rv-tuan-thuan.jpg" alt="Sách Leadership in Commercial Transformation với lời đề tặng của tác giả" loading="lazy"></button>
+      <div class="t">
+        <span class="k">REVIEW SÁCH LEADERSHIP</span>
+        <blockquote><p>Người ta đã viết và nói về lãnh đạo và thay đổi cả ngàn năm, nhưng thật không thừa khi ngay lúc này lại được nhắc nhở về tầm quan trọng của chúng – khi AI đang thay đổi công việc và cuộc sống của chúng ta theo một tốc độ mà hiếm ai mường tượng được, thì có một thứ sẽ luôn còn lại: tương tác giữa người và người, và làm sao để tận dụng những tương tác đó để đưa doanh nghiệp đạt được những thành tựu bền vững.</p><p>Đây không phải là cuốn sách dễ đọc dạng self-help, nó mang dáng dấp của một cuốn giáo trình sau đại học. Mình định nghiền hết trong một chuyến bay, nhưng chỉ mấy trang đầu đã nhận ra nó không phải để đọc nhanh – nó thật sự là một practical playbook để đọc với tốc độ có kiểm soát, rồi quay lại nhiều lần để thực hành và tìm công cụ khi gặp tình huống phù hợp.</p></blockquote>
+        <b>Anh Phan Tuấn Thuận</b><small>Country Head, Transmedic Việt Nam</small>
+      </div>
+    </div>
+    <dialog class="rlb" id="lrvd"><img src="assets/review/rv-tuan-thuan.jpg" alt=""></dialog>
+    <script>{const d=document.getElementById('lrvd');document.getElementById('lrvb').onclick=()=>d.showModal();d.onclick=()=>d.close()}</script>
   </div>
   <div class="wrap why">
     <div class="w1">
       <span class="k">Từ tác giả</span>
       <h3>Vì sao tôi viết cuốn sách này</h3>
       <p>Suốt sự nghiệp trong lĩnh vực kinh doanh và marketing dược phẩm, tôi đã chứng kiến một kịch bản lặp lại dưới nhiều hình thức. Công ty thống nhất cần bước vào một thị trường hay một kênh mới, rồi vẫn vận hành y như trước. Sales và Marketing nghe cùng những ưu tiên nhưng mỗi bên hiểu một kiểu. Cơ chế thưởng và chỉ số đánh giá vẫn khuyến khích hành vi cũ, trong khi lãnh đạo nói về hành vi mới.</p>
+      <details class="rd"><summary>Đọc tiếp</summary>
       <p>Chính tôi cũng từng ở trong những kịch bản đó. Nhìn lại, chiến lược hiếm khi là vấn đề chính. Câu hỏi khó hơn là tổ chức có thể thay đổi cách làm việc trong khi vẫn phải đạt kết quả kinh doanh của hôm nay hay không. Những trải nghiệm ấy dẫn tôi đến niềm tin cốt lõi của cuốn sách:</p>
+      </details>
       <p class="belief">Chiến lược chuyển đổi có thể xác định tổ chức cần đi đến đâu, nhưng chính năng lực lãnh đạo quyết định tổ chức có xây dựng được tư duy, năng lực, mô hình vận hành và cách làm việc hằng ngày để đến được đích – và duy trì được tiến bộ – hay không.</p>
       <p class="sig">Fiona Trần</p>
     </div>
@@ -156,44 +249,61 @@
       </details>
       <p class="src">Trích và dịch từ Lời mở đầu (Preface) của bản tiếng Anh.</p>
     </div>
-    <style>
-    .lrv{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:30px;align-items:center;margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden}
-    .lrv button{border:0;padding:0;cursor:zoom-in;display:block;height:100%}.lrv img{width:100%;height:100%;object-fit:cover;display:block}
-    .lrv .t{padding:28px 30px 28px 0}.lrv .k{color:var(--goldtx);font-weight:700;font-size:13px;letter-spacing:.05em}
-    .lrv blockquote{margin:12px 0 16px;font-size:16px;line-height:1.65;border-left:3px solid var(--gold);padding-left:16px}
-    .lrv blockquote p{margin:0 0 10px}.lrv b{display:block}.lrv small{color:var(--mute)}
-    @media(max-width:860px){.lrv{grid-template-columns:1fr}.lrv .t{padding:0 22px 24px}}
-    </style>
-    <div class="lrv">
-      <button type="button" id="lrvb"><img src="assets/review/rv-tuan-thuan.jpg" alt="Sách Leadership in Commercial Transformation với lời đề tặng của tác giả" loading="lazy"></button>
-      <div class="t">
-        <span class="k">REVIEW SÁCH LEADERSHIP</span>
-        <blockquote><p>Người ta đã viết và nói về lãnh đạo và thay đổi cả ngàn năm, nhưng thật không thừa khi ngay lúc này lại được nhắc nhở về tầm quan trọng của chúng – khi AI đang thay đổi công việc và cuộc sống của chúng ta theo một tốc độ mà hiếm ai mường tượng được, thì có một thứ sẽ luôn còn lại: tương tác giữa người và người, và làm sao để tận dụng những tương tác đó để đưa doanh nghiệp đạt được những thành tựu bền vững.</p><p>Đây không phải là cuốn sách dễ đọc dạng self-help, nó mang dáng dấp của một cuốn giáo trình sau đại học. Mình định nghiền hết trong một chuyến bay, nhưng chỉ mấy trang đầu đã nhận ra nó không phải để đọc nhanh – nó thật sự là một practical playbook để đọc với tốc độ có kiểm soát, rồi quay lại nhiều lần để thực hành và tìm công cụ khi gặp tình huống phù hợp.</p></blockquote>
-        <b>Anh Phan Tuấn Thuận</b><small>Country Head, Transmedic Việt Nam</small>
-      </div>
-    </div>
-    <dialog class="rlb" id="lrvd"><img src="assets/review/rv-tuan-thuan.jpg" alt=""></dialog>
-    <script>{const d=document.getElementById('lrvd');document.getElementById('lrvb').onclick=()=>d.showModal();d.onclick=()=>d.close()}</script>
 
   </div>
 </section>
 
 <section class="band alt" id="cam-nang">
-  <div class="wrap bk2">
-    <div class="cv"><img src="assets/sach-cam-nang-bia.jpg" alt="Bìa sách Cẩm nang thực chiến phát triển sự nghiệp Dược sĩ"></div>
-    <div>
-      <span class="status">Đang phát hành</span>
-      <h2 style="margin-top:12px">Cẩm nang thực chiến phát triển sự nghiệp Dược sĩ</h2>
-      <p class="lede" style="margin-top:6px">“Tôi không hứa con đường phát triển sự nghiệp dễ dàng, nhưng chắc chắn bạn sẽ không đi một mình.”</p>
-      <p>Một “bản đồ thực chiến” cho sinh viên Dược và người đi làm 1–3 năm: hiểu ngành, chọn đúng hướng, vượt qua những năm đầu đi làm và tạo dấu ấn trong từng lĩnh vực – Sales, Marketing, Trade Marketing, Medical Affairs, Regulatory Affairs, nhà thuốc, QA/QC, Supply Chain và dược lâm sàng.</p>
-      <p>Cuốn sách được hình thành từ hơn 1.300 giờ coaching và những câu hỏi lặp đi lặp lại: “Ra trường nên đi hướng nào?”, “Vì sao có người đi rất nhanh, còn mình vẫn dậm chân tại chỗ?”</p>
-      <div class="facts">
-        <div><b>Tác giả</b>Dược sĩ Fiona Trần</div>
-        <div><b>Nhà xuất bản</b>NXB Thế Giới</div>
-        <div><b>Số trang · Khổ</b>220 trang · 14 × 20 cm</div>
-        <div><b>ISBN</b>978-632-02-0801-2</div>
+  <style>
+  .d3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-radius:18px;overflow:hidden;box-shadow:0 12px 30px #14273d22}
+  .d3>div{padding:20px 18px;color:#fff}.d3>div:nth-child(1){background:#14273d}.d3>div:nth-child(2){background:#27507d}.d3>div:nth-child(3){background:#b08518}
+  .d3 b{font-size:13px;letter-spacing:.06em;opacity:.75}.d3 strong{display:block;font-size:18px;line-height:1.35;margin:6px 0 10px}
+  .d3 ul{margin:0;padding-left:18px;font-size:14px;line-height:1.55;opacity:.92}
+  .lh .hook.q{font-style:italic}
+  @media(max-width:860px){.d3{grid-template-columns:1fr}.d3>div{padding:16px}}
+  </style>
+  <div class="wrap">
+    <div class="lh">
+      <div class="cv"><img src="assets/sach-cam-nang-bia.jpg" alt="Bìa sách Cẩm nang thực chiến phát triển sự nghiệp Dược sĩ"></div>
+      <div>
+        <span class="status">Đang phát hành</span>
+        <h2 style="margin-top:12px">Cẩm nang thực chiến phát triển sự nghiệp Dược sĩ</h2>
+        <p class="lede" style="margin-top:6px">Bản đồ thực chiến cho <b>sinh viên Dược</b> và <b>người đi làm 1–3 năm</b>.</p>
+        <p class="hook q">“Tôi không hứa con đường phát triển sự nghiệp dễ dàng, nhưng <b>chắc chắn bạn sẽ không đi một mình</b>.”</p>
+        <div class="kp">
+          <div><b>1.300+</b><small>giờ coaching đúc kết</small></div>
+          <div><b>15</b><small>chương thực chiến</small></div>
+          <div><b>9</b><small>lĩnh vực nghề Dược</small></div>
+          <div><b>220</b><small>trang · Tiếng Việt</small></div>
+        </div>
+        <div class="cta2"><a class="btn gold" href="#dat-sach" data-book="cam-nang">Đặt mua cuốn này</a><a class="btn ghost" href="#cn-noi-dung">Xem mục lục</a></div>
       </div>
-      <h3>Nội dung: 3 phần, 15 chương</h3>
+    </div>
+
+    <div class="lsec">
+      <h3>Cuốn sách giúp bạn trả lời</h3>
+      <div class="gn">
+        <div><i>🧭</i>Mình phù hợp với con đường nào trong ngành Dược?</div>
+        <div><i>🎒</i>Cần chuẩn bị gì cho 1–3 năm đầu đi làm?</div>
+        <div><i>📈</i>Vì sao có người thăng tiến rất nhanh, có người mãi đứng yên?</div>
+        <div><i>⭐</i>Làm sao tạo dấu ấn sự nghiệp ngay từ những năm đầu?</div>
+      </div>
+    </div>
+
+    <div class="lsec">
+      <h3>Hành trình 3 chặng trong sách</h3>
+      <p class="sl">Từ lúc còn ngồi trên giảng đường đến khi tạo dấu ấn trong nghề.</p>
+      <div class="d3">
+        <div><b>PHẦN I</b><strong>Hiểu ngành – hiểu mình, chọn đúng hướng</strong><ul><li>Bức tranh ngành Dược hiện tại &amp; 5 năm tới</li><li>Kim tự tháp kỹ năng ngành Dược</li><li>Hồ sơ nghề nghiệp &amp; thương hiệu cá nhân</li></ul></div>
+        <div><b>PHẦN II</b><strong>Vượt qua những năm đầu đi làm</strong><ul><li>90 ngày đầu tiên đi làm</li><li>Làm việc với quản lý &amp; đồng nghiệp</li><li>Sai lầm trong 3 năm đầu &amp; cách phòng tránh</li></ul></div>
+        <div><b>PHẦN III</b><strong>Tạo dấu ấn trong từng lĩnh vực</strong><ul><li>Bí quyết riêng cho 9 lĩnh vực nghề nghiệp</li><li>Những điều không ai nói trên giảng đường</li></ul></div>
+      </div>
+    </div>
+
+    <div class="lsec">
+      <h3>9 lĩnh vực nghề nghiệp được “mổ xẻ”</h3>
+      <div class="who2"><span class="m">Sales</span><span class="m">Marketing</span><span class="m">Trade Marketing</span><span>Medical Affairs &amp; MSL</span><span>Regulatory Affairs</span><span>Nhà thuốc</span><span>QA/QC</span><span>Supply Chain</span><span>Dược lâm sàng bệnh viện</span></div>
+      <details class="more" id="cn-noi-dung"><summary>Mục lục: 3 phần, 15 chương</summary><div>
       <ul class="toc">
         <li class="pt">Phần I · Hiểu ngành – hiểu mình, chọn đúng hướng</li>
         <li>Bức tranh ngành Dược hiện tại và 5 năm tới</li>
@@ -210,7 +320,16 @@
         <li>Quản lý nhà thuốc · QA/QC · Sản xuất · Supply Chain</li>
         <li>Dược lâm sàng bệnh viện</li>
       </ul>
-      <div class="buy"><a class="btn gold" href="#dat-sach" data-book="cam-nang">Đặt mua cuốn này</a><a class="btn ghost" href="cong-dong.html#tang-sach">Hành trình tặng sách cho các trường</a></div>
+      </div></details>
+      <details class="more"><summary>Thông tin sách</summary><div>
+      <div class="facts">
+        <div><b>Tác giả</b>Dược sĩ Fiona Trần</div>
+        <div><b>Nhà xuất bản</b>NXB Thế Giới</div>
+        <div><b>Số trang · Khổ</b>220 trang · 14 × 20 cm</div>
+        <div><b>ISBN</b>978-632-02-0801-2</div>
+      </div>
+      </div></details>
+      <p style="margin-top:18px"><a class="btn ghost" href="cong-dong.html#tang-sach">Hành trình tặng sách cho các trường</a></p>
     </div>
   </div>
   <div class="wrap why">
@@ -218,8 +337,10 @@
       <span class="k">Từ tác giả</span>
       <h3>Vì sao tôi viết cuốn sách này</h3>
       <p>Trong nhiều năm làm nghề và đào tạo, rất nhiều học viên, sinh viên và các bạn trẻ đã tin tưởng chia sẻ với tôi những băn khoăn rất thật về nghề nghiệp: từ “em không biết mình hợp gì”, “em sợ chọn sai” cho đến “em đã đi làm rồi nhưng thấy mình đang đứng yên”.</p>
+      <details class="rd"><summary>Đọc tiếp</summary>
       <p>Chính những cuộc trò chuyện đó đã thôi thúc tôi hệ thống lại những trải nghiệm, chắt lọc các bài học, và viết nên cuốn sách này như một bản đồ để phần nào giúp người đi sau bớt lạc hướng.</p>
       <p>Tôi không viết cuốn sách này để dạy bạn phải đi theo một con đường cố định. Tôi viết để giúp bạn hiểu mình hơn, hiểu nghề hơn, và đưa ra lựa chọn tỉnh táo hơn. Nếu có một đoạn khiến bạn dừng lại suy nghĩ, một câu khiến bạn thấy đúng với bản thân mình, hay một chương giúp bạn tránh được một sai lầm không đáng có – thì với tôi, cuốn sách này đã hoàn thành sứ mệnh của nó.</p>
+      </details>
       <p class="sig">Fiona Trần</p>
     </div>
     <div>
@@ -263,7 +384,7 @@
 .rc blockquote{margin:12px 18px 10px;color:#e3ecf5;font-size:15px;line-height:1.6;position:relative;padding-left:14px;border-left:3px solid var(--gold)}
 .rc figcaption{padding:0 18px 16px}.rc figcaption b{display:block;color:#fff}.rc figcaption small{color:#9fb3c8;font-size:13px}
 dialog.rlb{border:0;padding:0;background:transparent;max-width:94vw}dialog.rlb::backdrop{background:rgba(8,16,28,.9)}dialog.rlb img{max-width:94vw;max-height:90vh;border-radius:12px;display:block}
-@media(max-width:860px){.rv{grid-template-columns:1fr}}
+@media(max-width:860px){.rv{grid-template-columns:1fr}.rcs{columns:auto;display:grid;grid-auto-flow:column;grid-auto-columns:84%;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;align-items:start;padding-bottom:10px}.rc{margin:0;scroll-snap-align:start}.rsw{display:block!important}}
 </style>
 <section class="band dark" id="review">
   <div class="wrap">
@@ -281,7 +402,7 @@ dialog.rlb{border:0;padding:0;background:transparent;max-width:94vw}dialog.rlb::
         </ul>
       </div>
     </div>
-    <h3 style="color:#fff;margin-top:42px">Độc giả nói gì về cuốn sách</h3>
+    <h3 style="color:#fff;margin-top:42px">Độc giả nói gì về cuốn sách</h3><p class="rsw" style="display:none;color:#9fb3c8;margin:4px 0 0">Vuốt ngang để xem thêm →</p>
     <div class="rcs" id="rcs"><figure class="rc"><button type="button" class="ri"><img src="assets/review/rv-anh-khoa.jpg" alt="Cẩm nang thực chiến phát triển sự nghiệp Dược sĩ" loading="lazy"></button><blockquote>Nếu có thể quay ngược thời gian trở về 8 năm trước – cái năm mình ra trường, mình sẽ mang tặng mình cuốn sách này. Trong suốt 8 năm giảng dạy, tìm hiểu về ngành dược và làm việc tại nhiều công ty dược phẩm đa quốc gia, mình đã đọc không ít đầu sách về nghề nghiệp, nhưng đây là một trong số rất ít cuốn thực sự “chạm” đến tận đáy lòng mình. Cuốn sách không nhìn ngành dược qua một lăng kính quá hẹp mà mở ra bức tranh đa dạng của toàn ngành. Có lẽ giá trị lớn nhất không phải là cho người đọc một câu trả lời sẵn có, mà là giúp họ đặt ra những câu hỏi đúng về tương lai nghề nghiệp của mình.</blockquote><figcaption><b>Anh Trần Anh Khoa</b><small>8 năm giảng dạy &amp; làm việc tại các công ty dược đa quốc gia · Facebook</small></figcaption></figure><figure class="rc"><button type="button" class="ri"><img src="assets/review/rv-thu-vien.jpg" alt="Sách có mặt tại thư viện Charlottetown, Canada" loading="lazy"></button><span class="rcap">Sách có mặt tại thư viện Charlottetown, Canada</span><blockquote>Chúc mừng DS NCS Trần Thảo Phước với quyển sách về dược sĩ Việt Nam đã vươn ra thế giới – “Cẩm nang thực chiến phát triển sự nghiệp Dược sĩ” với mã số ISBN quốc tế đã chính thức có mặt tại Charlottetown Library Learning Centre. Tôi quý quyển sách này vì giúp sinh viên dược và ai yêu thích healthcare tiếp cận công việc với góc nhìn thực tế, đa chiều về con đường nghề nghiệp. Mua 1 quyển tặng con gái, tôi cũng muốn lan toả tới các bạn Dược sĩ trẻ bí quyết để thành công.</blockquote><figcaption><b>DS. Hoài</b><small>Bình luận trên Facebook</small></figcaption></figure><figure class="rc"><button type="button" class="ri"><img src="assets/review/rv-le-cao-bao.jpg" alt="Lễ ra mắt sách tại FAHASA" loading="lazy"></button><span class="rcap">Lễ ra mắt sách tại FAHASA</span><blockquote>Thật sự ngưỡng mộ, sau nhiều năm tâm huyết với nghề, những kiến thức, kinh nghiệm và trải nghiệm của chị Thảo Phước đã được chia sẻ một cách trọn vẹn trong cuốn sách này. Không chỉ là một cuốn sách, mà như một bản đồ hành trình giúp thế hệ trẻ, đặc biệt là các bạn dược sĩ, định hình con đường của mình và phát triển vững vàng hơn.</blockquote><figcaption><b>Anh Lê Cao Bảo</b><small>Phó Giám đốc Marketing, FPT Long Châu · LinkedIn</small></figcaption></figure><figure class="rc"><button type="button" class="ri"><img src="assets/review/rv-hanh-trang.jpg" alt="Chị Hạnh Trang" loading="lazy"></button><blockquote>Cuốn sách quá xịn sò, tâm huyết dành cho các thế hệ dược sĩ trẻ. Đọc từng trang sách mà ước gì cách đây mười mấy năm mình có quyển sách này, sẽ đỡ tốn thời gian tìm hiểu và có ngay những kiến thức giá trị cho hành trình phát triển sự nghiệp của mình.</blockquote><figcaption><b>Chị Hạnh Trang</b><small>Facebook</small></figcaption></figure><figure class="rc"><button type="button" class="ri"><img src="assets/review/rv-hoai-thanh.jpg" alt="Huỳnh Thị Hoài Thanh" loading="lazy"></button><blockquote>Một cuốn sách chứa đựng nhiều kiến thức và trải nghiệm thực tế của một người dày dạn kinh nghiệm trong ngành. Thật sự đáng nể!</blockquote><figcaption><b>Huỳnh Thị Hoài Thanh</b><small>Facebook</small></figcaption></figure><figure class="rc"><button type="button" class="ri"><img src="assets/review/rv-thanh-luan.jpg" alt="Anh Nguyễn Thành Luân" loading="lazy"></button><blockquote>Thực sự ngưỡng mộ những người tận tâm với nghề và đầy nhiệt huyết trong sự phát triển đội ngũ kế thừa. Chúc mừng cột mốc ý nghĩa và đáng nhớ của chị Trần Thảo Phước và The Thrive Hub.</blockquote><figcaption><b>Anh Nguyễn Thành Luân</b><small>Facebook</small></figcaption></figure><figure class="rc"><button type="button" class="ri"><img src="assets/review/rv-pharmacistup.jpg" alt="PharmacistUp" loading="lazy"></button><blockquote>Cộng đồng PharmacistUp giới thiệu cuốn sách tới các bạn dược sĩ: kiến thức thực tiễn, định hướng rõ ràng, phát triển bền vững.</blockquote><figcaption><b>PharmacistUp</b><small>Fanpage cộng đồng dược sĩ</small></figcaption></figure></div>
     <dialog class="rlb" id="rlb"><img alt=""></dialog>
     <script>{const L=document.getElementById('rlb'),I=L.querySelector('img');document.getElementById('rcs').addEventListener('click',e=>{const b=e.target.closest('.ri');if(!b)return;const m=b.querySelector('img');I.src=m.src;I.alt=m.alt;L.showModal()});L.addEventListener('click',()=>L.close())}</script>

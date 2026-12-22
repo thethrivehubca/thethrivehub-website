@@ -83,13 +83,90 @@
 </section>
 
 <section class="band" id="leadership">
-  <div class="wrap bk2">
-    <div class="cv"><img src="../assets/sach-leadership.jpg" alt="Cover of Leadership in Commercial Transformation by Fiona Trần"></div>
-    <div>
-      <span class="status pre">Pre-order · Expected January 10, 2027</span>
-      <h2 style="margin-top:12px">Leadership in Commercial Transformation</h2>
-      <p class="lede" style="margin-top:6px">A Practical Playbook for Building the Capabilities for Sustainable Growth</p>
-      <h3 style="margin-top:18px">Who is this book for?</h3>
+  <style>
+  .lh{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:44px;align-items:center}
+  .lh .cv img{width:100%;border-radius:12px;box-shadow:0 22px 50px #14273d55}
+  .lh .hook{font-size:19px;line-height:1.55;margin:14px 0 0;color:var(--ink)}
+  .lh .hook b{color:var(--goldtx)}
+  .kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:22px 0}
+  .kp div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 10px;text-align:center}
+  .kp b{display:block;font-size:28px;line-height:1.1;color:var(--goldtx)}.kp small{font-size:13px;color:var(--mute)}
+  .lh .cta2{display:flex;flex-wrap:wrap;gap:10px}
+  .lsec{margin-top:46px}.lsec>h3{font-size:22px;margin:0 0 6px}.lsec>.sl{color:var(--mute);margin:0 0 16px}
+  .gn{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+  .gn div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;font-weight:600;line-height:1.45}
+  .gn i{font-style:normal;display:flex;width:38px;height:38px;border-radius:12px;align-items:center;justify-content:center;background:light-dark(#fff4cc,#3a3214);font-size:20px;margin-bottom:10px}
+  .d5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border-radius:18px;overflow:hidden;box-shadow:0 12px 30px #14273d22}
+  .d5 div{padding:18px 16px;color:#fff;position:relative}
+  .d5 div:nth-child(1){background:#14273d}.d5 div:nth-child(2){background:#1d3a5c}.d5 div:nth-child(3){background:#27507d}.d5 div:nth-child(4){background:#9a7414}.d5 div:nth-child(5){background:#c9971c}
+  .d5 b{display:block;font-size:34px;line-height:1;opacity:.35}.d5 strong{display:block;font-size:18px;margin:6px 0 4px}.d5 span{font-size:14px;opacity:.9;line-height:1.4;display:block}
+  .d5n{margin-top:12px;font-size:14px;color:var(--mute)}
+  .pc{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(300px,1fr);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+  .pc blockquote{scroll-snap-align:start;margin:0;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:16px;padding:20px;display:flex;flex-direction:column;justify-content:space-between}
+  .pc p{margin:0 0 14px;font-size:16px;line-height:1.55;font-weight:500}.pc footer{font-weight:700;font-size:14px}.pc footer span{display:block;font-weight:400;color:var(--mute);font-size:13px}
+  .who2{display:flex;flex-wrap:wrap;gap:8px}.who2 span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600}.who2 span.m{border-color:var(--gold);background:light-dark(#fff8e1,#3a3214)}
+  details.more{margin-top:14px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+  details.more>summary{cursor:pointer;padding:14px 18px;font-weight:700;list-style:none;display:flex;justify-content:space-between;align-items:center}
+  details.more>summary::after{content:"+";font-size:22px;color:var(--goldtx)}details.more[open]>summary::after{content:"–"}
+  details.more>div{padding:0 18px 18px}
+  .sw{display:none}
+  @media(max-width:860px){.sw{display:block}.lh{grid-template-columns:1fr;gap:22px}.lh .cv{max-width:240px;margin:0 auto}.lh h2{font-size:28px}.lh .hook{font-size:17px}
+   .kp{grid-template-columns:repeat(2,minmax(0,1fr))}.gn{grid-template-columns:1fr 1fr}
+   .d5{grid-template-columns:1fr}.d5 div{display:grid;grid-template-columns:48px 1fr;column-gap:10px;padding:14px 16px}.d5 b{grid-row:span 2;font-size:30px;align-self:center}.d5 strong{margin:0}
+   .pc{grid-auto-columns:86%}}
+  @media(max-width:520px){.gn{grid-template-columns:1fr}.gn div{display:flex;gap:12px;align-items:center;padding:12px 14px}.gn i{margin:0;flex:none}}
+  </style>
+  <div class="wrap">
+    <div class="lh">
+      <div class="cv"><img src="../assets/sach-leadership.jpg" alt="Cover of Leadership in Commercial Transformation by Fiona Trần"></div>
+      <div>
+        <span class="status pre">Pre-order · Expected January 10, 2027</span>
+        <h2 style="margin-top:12px">Leadership in Commercial Transformation</h2>
+        <p class="lede" style="margin-top:6px">A Practical Playbook for Building the Capabilities for Sustainable Growth</p>
+        <p class="hook">Strategy tells an organization where to go – <b>leadership decides whether it gets there</b>. A hands-on playbook for leading commercial transformation in pharma and healthcare.</p>
+        <div class="kp">
+          <div><b>5D</b><small>transformation model</small></div>
+          <div><b>20</b><small>practical chapters</small></div>
+          <div><b>5</b><small>functional playbooks</small></div>
+          <div><b>288</b><small>pages · English</small></div>
+        </div>
+        <div class="cta2"><a class="btn gold" href="#dat-sach" data-book="leadership">Pre-order now</a><a class="btn ghost" href="#l-noi-dung">See contents</a></div>
+      </div>
+    </div>
+
+    <div class="lsec">
+      <h3>What you’ll be able to do</h3>
+      <div class="gn">
+        <div><i>🎯</i>Turn strategic direction into clear priorities and actions</div>
+        <div><i>🤝</i>Influence without authority</div>
+        <div><i>💬</i>Lead difficult conversations when people fear change</div>
+        <div><i>🚀</i>Build the capabilities to step into senior leadership</div>
+      </div>
+    </div>
+
+    <div class="lsec">
+      <h3>At the heart of the book: the 5D model</h3>
+      <p class="sl">Connecting strategic ambition with real organizational change.</p>
+      <div class="d5">
+        <div><b>1</b><strong>Diagnose</strong><span>See the real problem before acting</span></div>
+        <div><b>2</b><strong>Define</strong><span>Define where the change must lead</span></div>
+        <div><b>3</b><strong>Design</strong><span>Design the roadmap, capabilities and operating model</span></div>
+        <div><b>4</b><strong>Deploy</strong><span>Deploy with your team and stakeholders</span></div>
+        <div><b>5</b><strong>Drive</strong><span>Sustain momentum and lasting results</span></div>
+      </div>
+      <p class="d5n">With practical tools such as the Stakeholder Influence Map · AI as an accelerator at every stage.</p>
+    </div>
+
+    <div class="lsec">
+      <h3>What leaders say</h3>
+      <p class="sl sw">Swipe for more →</p>
+      <div class="pc"><blockquote><p>“The book brings these elements into a clear, structured, and practical framework that helps leaders understand how to build the capabilities needed to drive and sustain meaningful business transformation.”</p><footer>Tran Nguyen (Nguyễn Phụng Trân)<span>Lecturer, McDougall Faculty of Business, UPEI, Canada · Former Managing Director, Constantia Vietnam</span></footer></blockquote><blockquote><p>“What I liked most is that it is practical. It doesn’t just talk about ideas. It gives you tools you can actually use.”</p><footer>Dr. Siddhartha Pappala<span>Associate Director, Financial Services Advisory, KPMG India</span></footer></blockquote><blockquote><p>“What I liked about her 5D framework is that it connects a growth plan with the work people actually do.”</p><footer>Trần Kim Hạnh<span>HR Director, Vinamilk · Former Regional HR Director, Abbott</span></footer></blockquote></div>
+    </div>
+
+    <div class="lsec">
+      <h3>Who is this book for?</h3>
+      <div class="who2"><span class="m">Commercial middle managers</span><span class="m">Senior sales &amp; marketing leaders</span><span class="m">MBA / executive education</span><span>CEO · Country Manager · GM</span><span>Emerging leaders</span><span>Leadership development professionals</span></div>
+      <details class="more"><summary>Details for each group</summary><div>
       <div class="aud">
         <div class="main"><b>Written above all for: commercial managers and leaders, and MBA / executive education participants</b>
           <p><b>Regional and area sales managers, channel managers, key account leads, product and brand managers, marketing and trade marketing managers</b> – the people between strategy and the team. Strategy is set above, but whether change really happens depends on how you lead your team every day.</p>
@@ -102,15 +179,8 @@
           <div class="sub"><p><b>Senior leaders</b> – commercial directors, business unit heads and senior sales and marketing leaders: use the 5D model to design the transformation journey and build a shared language with their managers.</p><p><b>MBA and executive education participants</b> – a practical playbook linking transformation-leadership theory to real situations in pharma and healthcare.</p></div></div>
         <div><b>Also useful for</b><ul><li><b>CEOs, Country Managers and General Managers</b></li><li><b>Emerging leaders</b></li><li><b>Leadership development professionals</b></li></ul></div>
       </div>
-      <p>Written in English, the book can be read cover to cover or dipped into chapter by chapter, depending on your organization’s needs or your own development.</p>
-      <p>At its centre is the <b>5D Commercial Transformation Model</b> – Diagnose, Define, Design, Deploy, Drive – which connects strategic ambition with real organizational change, plus practical tools such as the Stakeholder Influence Map. AI is treated as an accelerator at every stage.</p>
-      <div class="facts">
-        <div><b>Author</b>Fiona Trần</div>
-        <div><b>Publisher</b>Thế Giới Publishers</div>
-        <div><b>Pages · Size</b>288 pages · 15.5 × 24 cm · English</div>
-        <div><b>ISBN</b>978-632-02-1719-9</div>
-      </div>
-      <h3>Contents: 5 parts, 20 chapters</h3>
+      </div></details>
+      <details class="more" id="l-noi-dung"><summary>Contents: 5 parts, 20 chapters</summary><div>
       <ul class="toc">
         <li class="pt">Part I · Why Commercial Transformation?</li>
         <li>When Success Becomes the Problem</li><li>Strategy Is Not Transformation</li><li>The Commercial Transformation Leader</li>
@@ -123,21 +193,44 @@
         <li class="pt">Part V · The Playbook</li>
         <li>Marketing · Sales · Customer Experience</li><li>Digital, Data &amp; AI · Breaking the Functional Silos</li>
       </ul>
-      <h3 style="margin-top:26px">Praise for the book</h3>
-      <div class="praise">
-        <blockquote><p>“The book brings these elements into a clear, structured, and practical framework that helps leaders understand how to build the capabilities needed to drive and sustain meaningful business transformation.”</p><footer>Tran Nguyen (Nguyễn Phụng Trân)<span>Lecturer, McDougall Faculty of Business, UPEI, Canada · Former Managing Director, Constantia Vietnam</span></footer></blockquote>
-        <blockquote><p>“What I liked most is that it is practical. It doesn’t just talk about ideas. It gives you tools you can actually use.”</p><footer>Dr. Siddhartha Pappala<span>Associate Director, Financial Services Advisory, KPMG India</span></footer></blockquote>
-        <blockquote><p>“What I liked about her 5D framework is that it connects a growth plan with the work people actually do.”</p><footer>Trần Kim Hạnh<span>HR Director, Vinamilk · Former Regional HR Director, Abbott</span></footer></blockquote>
+      </div></details>
+      <details class="more"><summary>Book details</summary><div class="bk2">
+      <div class="facts">
+        <div><b>Author</b>Fiona Trần</div>
+        <div><b>Publisher</b>Thế Giới Publishers</div>
+        <div><b>Pages · Size</b>288 pages · 15.5 × 24 cm · English</div>
+        <div><b>ISBN</b>978-632-02-1719-9</div>
       </div>
-      <div class="buy"><a class="btn gold" href="#dat-sach" data-book="leadership">Pre-order now</a></div>
+      <p style="margin:0">Written in English, the book can be read cover to cover or chapter by chapter, as you or your organization need.</p>
+      </div></details>
     </div>
+    <style>
+    .lrv{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:30px;align-items:center;margin-top:46px;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+    .lrv button{border:0;padding:0;cursor:zoom-in;display:block;height:100%}.lrv img{width:100%;height:100%;object-fit:cover;display:block}
+    .lrv .t{padding:28px 30px 28px 0}.lrv .k{color:var(--goldtx);font-weight:700;font-size:13px;letter-spacing:.05em}
+    .lrv blockquote{margin:12px 0 16px;font-size:16px;line-height:1.65;border-left:3px solid var(--gold);padding-left:16px}
+    .lrv blockquote p{margin:0 0 10px}.lrv b{display:block}.lrv small{color:var(--mute)}
+    @media(max-width:860px){.lrv{grid-template-columns:1fr}.lrv .t{padding:0 22px 24px}}
+    </style>
+    <div class="lrv">
+      <button type="button" id="lrvb"><img src="../assets/review/rv-tuan-thuan.jpg" alt="Leadership in Commercial Transformation with the author’s dedication" loading="lazy"></button>
+      <div class="t">
+        <span class="k">LEADERSHIP BOOK REVIEW</span>
+        <blockquote><p>People have written and spoken about leadership and change for a thousand years, yet it is far from redundant to be reminded of their importance now. As AI reshapes our work and lives at a pace few could imagine, one thing will always remain: the interaction between people – and how we use it to lead a business to lasting results.</p><p>This isn’t an easy self-help read – it feels like a graduate-level textbook. I planned to finish it on a flight, but a few pages in I realised it isn’t meant to be read fast. It’s a true practical playbook: read it at a measured pace, then come back again and again to practise and find the right tool for each situation.</p></blockquote>
+        <b>Phan Tuấn Thuận</b><small>Country Head, Transmedic Vietnam</small>
+      </div>
+    </div>
+    <dialog class="rlb" id="lrvd"><img src="../assets/review/rv-tuan-thuan.jpg" alt=""></dialog>
+    <script>{const d=document.getElementById('lrvd');document.getElementById('lrvb').onclick=()=>d.showModal();d.onclick=()=>d.close()}</script>
   </div>
   <div class="wrap why">
     <div class="w1">
       <span class="k">From the author</span>
       <h3>Why I wrote this book</h3>
       <p>Throughout my career in pharmaceutical sales and marketing, I have watched this pattern repeat itself in different forms. A company agrees it needs to enter a new market or channel, then keeps running the business exactly as before. Sales and Marketing hear the same priorities and come away with different interpretations. Incentives and performance measures continue to reward old behaviors while leaders talk about new ones.</p>
+      <details class="rd"><summary>Keep reading</summary>
       <p>I have been part of some of these patterns myself. Looking back, the strategy was seldom the main problem. The harder question was whether the organization could change how it worked while still delivering the business it had today. Those experiences led to the belief at the core of this book:</p>
+      </details>
       <p class="belief">A transformation strategy may define where an organization needs to go, but leadership determines whether it can develop the mindset, capabilities, operating models, and everyday practices needed to get there and sustain its progress.</p>
       <p class="sig">Fiona Trần</p>
     </div>
@@ -156,44 +249,61 @@
       </details>
       <p class="src">Excerpt from the Preface.</p>
     </div>
-    <style>
-    .lrv{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:30px;align-items:center;margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden}
-    .lrv button{border:0;padding:0;cursor:zoom-in;display:block;height:100%}.lrv img{width:100%;height:100%;object-fit:cover;display:block}
-    .lrv .t{padding:28px 30px 28px 0}.lrv .k{color:var(--goldtx);font-weight:700;font-size:13px;letter-spacing:.05em}
-    .lrv blockquote{margin:12px 0 16px;font-size:16px;line-height:1.65;border-left:3px solid var(--gold);padding-left:16px}
-    .lrv blockquote p{margin:0 0 10px}.lrv b{display:block}.lrv small{color:var(--mute)}
-    @media(max-width:860px){.lrv{grid-template-columns:1fr}.lrv .t{padding:0 22px 24px}}
-    </style>
-    <div class="lrv">
-      <button type="button" id="lrvb"><img src="../assets/review/rv-tuan-thuan.jpg" alt="Leadership in Commercial Transformation with the author’s dedication" loading="lazy"></button>
-      <div class="t">
-        <span class="k">LEADERSHIP BOOK REVIEW</span>
-        <blockquote><p>People have written and spoken about leadership and change for a thousand years, yet it is far from redundant to be reminded of their importance now. As AI reshapes our work and lives at a pace few could imagine, one thing will always remain: the interaction between people – and how we use it to lead a business to lasting results.</p><p>This isn’t an easy self-help read – it feels like a graduate-level textbook. I planned to finish it on a flight, but a few pages in I realised it isn’t meant to be read fast. It’s a true practical playbook: read it at a measured pace, then come back again and again to practise and find the right tool for each situation.</p></blockquote>
-        <b>Phan Tuấn Thuận</b><small>Country Head, Transmedic Vietnam</small>
-      </div>
-    </div>
-    <dialog class="rlb" id="lrvd"><img src="../assets/review/rv-tuan-thuan.jpg" alt=""></dialog>
-    <script>{const d=document.getElementById('lrvd');document.getElementById('lrvb').onclick=()=>d.showModal();d.onclick=()=>d.close()}</script>
 
   </div>
 </section>
 
 <section class="band alt" id="cam-nang">
-  <div class="wrap bk2">
-    <div class="cv"><img src="../assets/sach-cam-nang-bia.jpg" alt="Cover of A Practical Handbook for Pharmacist Career Development"></div>
-    <div>
-      <span class="status">Available now</span>
-      <h2 style="margin-top:12px">Cẩm nang thực chiến phát triển sự nghiệp Dược sĩ</h2>
-      <p class="lede" style="margin-top:6px">“I can’t promise that building your career will be easy, but I can promise you won’t walk the path alone.” (Book in Vietnamese.)</p>
-      <p>A hands-on “career map” for pharmacy students and professionals in their first one to three years: understanding the industry, choosing the right path, getting through the early years and making your mark in every field – sales, marketing, trade marketing, medical affairs, regulatory affairs, community pharmacy, QA/QC, supply chain and clinical pharmacy.</p>
-      <p>The book grew out of more than 1,300 hours of coaching and the questions that kept coming up: “Which path should I take after graduation?” and “Why do some people move up fast while I’m standing still?”</p>
-      <div class="facts">
-        <div><b>Author</b>Fiona Trần, Pharmacist</div>
-        <div><b>Publisher</b>Thế Giới Publishers</div>
-        <div><b>Pages · Size</b>220 pages · 14 × 20 cm</div>
-        <div><b>ISBN</b>978-632-02-0801-2</div>
+  <style>
+  .d3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-radius:18px;overflow:hidden;box-shadow:0 12px 30px #14273d22}
+  .d3>div{padding:20px 18px;color:#fff}.d3>div:nth-child(1){background:#14273d}.d3>div:nth-child(2){background:#27507d}.d3>div:nth-child(3){background:#b08518}
+  .d3 b{font-size:13px;letter-spacing:.06em;opacity:.75}.d3 strong{display:block;font-size:18px;line-height:1.35;margin:6px 0 10px}
+  .d3 ul{margin:0;padding-left:18px;font-size:14px;line-height:1.55;opacity:.92}
+  .lh .hook.q{font-style:italic}
+  @media(max-width:860px){.d3{grid-template-columns:1fr}.d3>div{padding:16px}}
+  </style>
+  <div class="wrap">
+    <div class="lh">
+      <div class="cv"><img src="../assets/sach-cam-nang-bia.jpg" alt="Cover of A Practical Handbook for Pharmacist Career Development"></div>
+      <div>
+        <span class="status">Available now</span>
+        <h2 style="margin-top:12px">Cẩm nang thực chiến phát triển sự nghiệp Dược sĩ</h2>
+        <p class="lede" style="margin-top:6px">A hands-on career map for <b>pharmacy students</b> and <b>professionals in their first 1–3 years</b>. (Book in Vietnamese.)</p>
+        <p class="hook q">“I can’t promise that building your career will be easy, but <b>I can promise you won’t walk the path alone</b>.”</p>
+        <div class="kp">
+          <div><b>1.300+</b><small>hours of coaching distilled</small></div>
+          <div><b>15</b><small>practical chapters</small></div>
+          <div><b>9</b><small>pharma career fields</small></div>
+          <div><b>220</b><small>pages · Vietnamese</small></div>
+        </div>
+        <div class="cta2"><a class="btn gold" href="#dat-sach" data-book="cam-nang">Order this book</a><a class="btn ghost" href="#cn-noi-dung">See contents</a></div>
       </div>
-      <h3>Contents: 3 parts, 15 chapters</h3>
+    </div>
+
+    <div class="lsec">
+      <h3>Questions this book answers</h3>
+      <div class="gn">
+        <div><i>🧭</i>Which pharma path suits me?</div>
+        <div><i>🎒</i>What should I prepare for my first 1–3 years?</div>
+        <div><i>📈</i>Why do some move up fast while others stand still?</div>
+        <div><i>⭐</i>How do I make my mark early?</div>
+      </div>
+    </div>
+
+    <div class="lsec">
+      <h3>The book’s three-stage journey</h3>
+      <p class="sl">From the lecture hall to making your mark in the profession.</p>
+      <div class="d3">
+        <div><b>PART I</b><strong>Know the industry, know yourself, choose your path</strong><ul><li>Pharma today &amp; the next 5 years</li><li>The pharma skills pyramid</li><li>Your profile &amp; personal brand</li></ul></div>
+        <div><b>PART II</b><strong>Getting through the early years</strong><ul><li>Your first 90 days</li><li>Working with managers &amp; colleagues</li><li>Early mistakes &amp; how to avoid them</li></ul></div>
+        <div><b>PART III</b><strong>Making your mark in each field</strong><ul><li>Specific advice for 9 career fields</li><li>What nobody tells you in lectures</li></ul></div>
+      </div>
+    </div>
+
+    <div class="lsec">
+      <h3>9 career fields explored</h3>
+      <div class="who2"><span class="m">Sales</span><span class="m">Marketing</span><span class="m">Trade Marketing</span><span>Medical Affairs &amp; MSL</span><span>Regulatory Affairs</span><span>Community pharmacy</span><span>QA/QC</span><span>Supply Chain</span><span>Hospital clinical pharmacy</span></div>
+      <details class="more" id="cn-noi-dung"><summary>Contents: 3 parts, 15 chapters</summary><div>
       <ul class="toc">
         <li class="pt">Part I · Know the industry, know yourself, choose the right path</li>
         <li>The pharma industry today and over the next five years</li>
@@ -210,7 +320,16 @@
         <li>Pharmacy management · QA/QC · Production · Supply chain</li>
         <li>Hospital clinical pharmacy</li>
       </ul>
-      <div class="buy"><a class="btn gold" href="#dat-sach" data-book="cam-nang">Order this book</a><a class="btn ghost" href="cong-dong.html#tang-sach">Our book donations to universities</a></div>
+      </div></details>
+      <details class="more"><summary>Book details</summary><div>
+      <div class="facts">
+        <div><b>Author</b>Fiona Trần, Pharmacist</div>
+        <div><b>Publisher</b>Thế Giới Publishers</div>
+        <div><b>Pages · Size</b>220 pages · 14 × 20 cm</div>
+        <div><b>ISBN</b>978-632-02-0801-2</div>
+      </div>
+      </div></details>
+      <p style="margin-top:18px"><a class="btn ghost" href="cong-dong.html#tang-sach">Our book donations to universities</a></p>
     </div>
   </div>
   <div class="wrap why">
@@ -218,8 +337,10 @@
       <span class="k">From the author</span>
       <h3>Why I wrote this book</h3>
       <p>Over many years of working and teaching, students and young professionals have trusted me with very real worries about their careers: from “I don’t know what suits me” and “I’m afraid of choosing wrong” to “I’ve been working for a while, but I feel like I’m standing still.”</p>
+      <details class="rd"><summary>Keep reading</summary>
       <p>Those conversations pushed me to organize my experience, distil the lessons and write this book as a map to help those who come after lose their way a little less.</p>
       <p>I didn’t write this book to tell you to follow one fixed path. I wrote it to help you understand yourself, understand the profession and make clearer choices. If one passage makes you stop and think, one sentence rings true for you, or one chapter helps you avoid a needless mistake, then this book has done its job.</p>
+      </details>
       <p class="sig">Fiona Trần</p>
     </div>
     <div>
@@ -263,7 +384,7 @@
 .rc blockquote{margin:12px 18px 10px;color:#e3ecf5;font-size:15px;line-height:1.6;position:relative;padding-left:14px;border-left:3px solid var(--gold)}
 .rc figcaption{padding:0 18px 16px}.rc figcaption b{display:block;color:#fff}.rc figcaption small{color:#9fb3c8;font-size:13px}
 dialog.rlb{border:0;padding:0;background:transparent;max-width:94vw}dialog.rlb::backdrop{background:rgba(8,16,28,.9)}dialog.rlb img{max-width:94vw;max-height:90vh;border-radius:12px;display:block}
-@media(max-width:860px){.rv{grid-template-columns:1fr}}
+@media(max-width:860px){.rv{grid-template-columns:1fr}.rcs{columns:auto;display:grid;grid-auto-flow:column;grid-auto-columns:84%;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;align-items:start;padding-bottom:10px}.rc{margin:0;scroll-snap-align:start}.rsw{display:block!important}}
 </style>
 <section class="band dark" id="review">
   <div class="wrap">
@@ -281,7 +402,7 @@ dialog.rlb{border:0;padding:0;background:transparent;max-width:94vw}dialog.rlb::
         </ul>
       </div>
     </div>
-    <h3 style="color:#fff;margin-top:42px">What readers say</h3>
+    <h3 style="color:#fff;margin-top:42px">What readers say</h3><p class="rsw" style="display:none;color:#9fb3c8;margin:4px 0 0">Swipe for more →</p>
     <div class="rcs" id="rcs"><figure class="rc"><button type="button" class="ri"><img src="../assets/review/rv-anh-khoa.jpg" alt="The Practical Career Handbook for Pharmacists" loading="lazy"></button><blockquote>If I could go back eight years to the year I graduated, I would give myself this book. In eight years of teaching, learning about pharma and working at several multinational pharma companies, I’ve read plenty of career books, but this is one of very few that truly touched me. It doesn’t look at pharma through a narrow lens – it opens up the whole, varied picture of the industry. Perhaps its greatest value isn’t handing readers a ready-made answer, but helping them ask the right questions about their future.</blockquote><figcaption><b>Trần Anh Khoa</b><small>Eight years teaching and working at multinational pharma companies · Facebook</small></figcaption></figure><figure class="rc"><button type="button" class="ri"><img src="../assets/review/rv-thu-vien.jpg" alt="The book on the shelf at the Charlottetown Library, Canada" loading="lazy"></button><span class="rcap">The book on the shelf at the Charlottetown Library, Canada</span><blockquote>Congratulations to Trần Thảo Phước – a book about Vietnamese pharmacists has reached the world. With its international ISBN, the handbook is now at the Charlottetown Library Learning Centre. I treasure it because it gives pharmacy students and anyone who loves healthcare a practical, many-sided view of the career path. I bought one for my daughter and want to share these keys to success with young pharmacists.</blockquote><figcaption><b>Hoài, Pharmacist</b><small>Facebook comment</small></figcaption></figure><figure class="rc"><button type="button" class="ri"><img src="../assets/review/rv-le-cao-bao.jpg" alt="Book launch at FAHASA" loading="lazy"></button><span class="rcap">Book launch at FAHASA</span><blockquote>Truly admirable – after many years devoted to the profession, Thảo Phước’s knowledge and experience are shared in full in this book. It’s more than a book: it’s a roadmap that helps the young generation, especially pharmacists, shape their path and grow with confidence.</blockquote><figcaption><b>Lê Cao Bảo</b><small>Deputy Marketing Director, FPT Long Châu · LinkedIn</small></figcaption></figure><figure class="rc"><button type="button" class="ri"><img src="../assets/review/rv-hanh-trang.jpg" alt="Hạnh Trang" loading="lazy"></button><blockquote>A brilliant, heartfelt book for young pharmacists. Reading each page, I wished I’d had it a dozen years ago – it would have saved so much time and given me valuable knowledge for my career right away.</blockquote><figcaption><b>Hạnh Trang</b><small>Facebook</small></figcaption></figure><figure class="rc"><button type="button" class="ri"><img src="../assets/review/rv-hoai-thanh.jpg" alt="Huỳnh Thị Hoài Thanh" loading="lazy"></button><blockquote>A book packed with knowledge and real experience from someone seasoned in the industry. Truly impressive!</blockquote><figcaption><b>Huỳnh Thị Hoài Thanh</b><small>Facebook</small></figcaption></figure><figure class="rc"><button type="button" class="ri"><img src="../assets/review/rv-thanh-luan.jpg" alt="Nguyễn Thành Luân" loading="lazy"></button><blockquote>Real admiration for people so devoted to the profession and so passionate about developing the next generation. Congratulations to Trần Thảo Phước and The Thrive Hub on a meaningful milestone.</blockquote><figcaption><b>Nguyễn Thành Luân</b><small>Facebook</small></figcaption></figure><figure class="rc"><button type="button" class="ri"><img src="../assets/review/rv-pharmacistup.jpg" alt="PharmacistUp" loading="lazy"></button><blockquote>The PharmacistUp community introduced the book to pharmacists: practical knowledge, clear direction, sustainable growth.</blockquote><figcaption><b>PharmacistUp</b><small>Pharmacist community page</small></figcaption></figure></div>
     <dialog class="rlb" id="rlb"><img alt=""></dialog>
     <script>{const L=document.getElementById('rlb'),I=L.querySelector('img');document.getElementById('rcs').addEventListener('click',e=>{const b=e.target.closest('.ri');if(!b)return;const m=b.querySelector('img');I.src=m.src;I.alt=m.alt;L.showModal()});L.addEventListener('click',()=>L.close())}</script>
