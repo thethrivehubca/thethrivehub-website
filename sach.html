@@ -95,7 +95,7 @@
   .lsec{margin-top:46px}.lsec>h3{font-size:22px;margin:0 0 6px}.lsec>.sl{color:var(--mute);margin:0 0 16px}
   .gn{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
   .gn div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;font-weight:600;line-height:1.45}
-  .gn i{font-style:normal;display:flex;width:38px;height:38px;border-radius:12px;align-items:center;justify-content:center;background:light-dark(#fff4cc,#3a3214);font-size:20px;margin-bottom:10px}
+  .gn i{font-style:normal;display:flex;width:38px;height:38px;border-radius:12px;align-items:center;justify-content:center;background:#14273d;margin-bottom:10px}.gn i svg{width:20px;height:20px;fill:none;stroke:#e3b341;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
   .d5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border-radius:18px;overflow:hidden;box-shadow:0 12px 30px #14273d22}
   .d5 div{padding:18px 16px;color:#fff;position:relative}
   .d5 div:nth-child(1){background:#14273d}.d5 div:nth-child(2){background:#1d3a5c}.d5 div:nth-child(3){background:#27507d}.d5 div:nth-child(4){background:#9a7414}.d5 div:nth-child(5){background:#c9971c}
@@ -103,13 +103,14 @@
   .d5n{margin-top:12px;font-size:14px;color:var(--mute)}
   .pc{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(300px,1fr);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
   .pc blockquote{scroll-snap-align:start;margin:0;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:16px;padding:20px;display:flex;flex-direction:column;justify-content:space-between}
-  .pc p{margin:0 0 14px;font-size:16px;line-height:1.55;font-weight:500}.pc footer{font-weight:700;font-size:14px}.pc footer span{display:block;font-weight:400;color:var(--mute);font-size:13px}
+  .pc p{margin:0 0 12px;font-size:15px;line-height:1.6;font-style:italic}.pc p strong{font-style:normal;font-weight:700;background:linear-gradient(transparent 60%,light-dark(#ffe9a6,#5a4a14) 60%)}.pc footer{margin-top:6px;padding-top:12px;border-top:1px solid var(--line)}.pc footer{font-weight:700;font-size:14px}.pc footer span{display:block;font-weight:400;color:var(--mute);font-size:13px}
   .who2{display:flex;flex-wrap:wrap;gap:8px}.who2 span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600}.who2 span.m{border-color:var(--gold);background:light-dark(#fff8e1,#3a3214)}
   details.more{margin-top:14px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
   details.more>summary{cursor:pointer;padding:14px 18px;font-weight:700;list-style:none;display:flex;justify-content:space-between;align-items:center}
   details.more>summary::after{content:"+";font-size:22px;color:var(--goldtx)}details.more[open]>summary::after{content:"–"}
   details.more>div{padding:0 18px 18px}
   .sw{display:none}
+  @media(min-width:861px){.pc.p4{grid-auto-flow:row;grid-template-columns:1fr 1fr;overflow:visible}}
   @media(max-width:860px){.sw{display:block}.lh{grid-template-columns:1fr;gap:22px}.lh .cv{max-width:240px;margin:0 auto}.lh h2{font-size:28px}.lh .hook{font-size:17px}
    .kp{grid-template-columns:repeat(2,minmax(0,1fr))}.gn{grid-template-columns:1fr 1fr}
    .d5{grid-template-columns:1fr}.d5 div{display:grid;grid-template-columns:48px 1fr;column-gap:10px;padding:14px 16px}.d5 b{grid-row:span 2;font-size:30px;align-self:center}.d5 strong{margin:0}
@@ -137,10 +138,10 @@
     <div class="lsec">
       <h3>Bạn sẽ làm được gì sau cuốn sách</h3>
       <div class="gn">
-        <div><i>🎯</i>Biến định hướng chiến lược thành ưu tiên và hành động cụ thể cho đội</div>
-        <div><i>🤝</i>Tạo ảnh hưởng khi không có quyền quyết định</div>
-        <div><i>💬</i>Dẫn dắt những cuộc trao đổi khó khi đội ngũ e ngại thay đổi</div>
-        <div><i>🚀</i>Chuẩn bị năng lực để bước lên vai trò lãnh đạo cấp cao</div>
+        <div><i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></i>Biến định hướng chiến lược thành ưu tiên và hành động cụ thể cho đội ngũ</div>
+        <div><i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.6a3.2 3.2 0 0 1 0 6.3M21 20c0-2.6-1.6-4.9-4-5.7"/></svg></i>Tạo ảnh hưởng khi không có quyền quyết định</div>
+        <div><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14h4"/></svg></i>Dẫn dắt những cuộc trao đổi khó khi đội ngũ e ngại thay đổi</div>
+        <div><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></i>Chuẩn bị năng lực để bước lên vai trò lãnh đạo cấp cao</div>
       </div>
     </div>
 
@@ -159,8 +160,9 @@
 
     <div class="lsec">
       <h3>Các nhà lãnh đạo nói gì</h3>
+      <p class="sl" style="margin-bottom:4px">Trích từ phần “Praise for” trong sách.</p>
       <p class="sl sw">Vuốt ngang để xem thêm →</p>
-      <div class="pc"><blockquote><p>“The book brings these elements into a clear, structured, and practical framework that helps leaders understand how to build the capabilities needed to drive and sustain meaningful business transformation.”</p><footer>Tran Nguyen (Nguyễn Phụng Trân)<span>Lecturer, McDougall Faculty of Business, UPEI, Canada · Former Managing Director, Constantia Vietnam</span></footer></blockquote><blockquote><p>“What I liked most is that it is practical. It doesn’t just talk about ideas. It gives you tools you can actually use.”</p><footer>Dr. Siddhartha Pappala<span>Associate Director, Financial Services Advisory, KPMG India</span></footer></blockquote><blockquote><p>“What I liked about her 5D framework is that it connects a growth plan with the work people actually do.”</p><footer>Trần Kim Hạnh<span>HR Director, Vinamilk · Former Regional HR Director, Abbott</span></footer></blockquote></div>
+      <div class="pc"><blockquote><p>Cuốn sách ra đời vào một thời điểm đặc biệt phù hợp. <strong>Sách đưa các yếu tố nền tảng của chuyển đổi doanh nghiệp thành một khung thực hành rõ ràng, có cấu trúc, giúp nhà lãnh đạo hiểu cách xây dựng năng lực để thúc đẩy và duy trì chuyển đổi thực chất.</strong></p><footer>Tran Nguyen (Nguyễn Phụng Trân)<span>Giảng viên Khoa Kinh doanh McDougall, Đại học Prince Edward Island (UPEI), Canada · Nguyên Tổng Giám đốc Constantia Việt Nam</span></footer></blockquote><blockquote><p>Mô hình 5D (Diagnose, Define, Design, Deploy, Drive) chạm đến tôi ngay lập tức, vì nó rất gần với cách chúng tôi thực sự quản lý công việc chuyển đổi. <strong>Điều tôi thích nhất là tính thực tiễn: sách không chỉ nói về ý tưởng mà trao cho bạn những công cụ có thể dùng ngay.</strong></p><footer>Dr. Siddhartha Pappala<span>Phó Giám đốc, Tư vấn Dịch vụ Tài chính · KPMG Ấn Độ</span></footer></blockquote><blockquote><p><strong>Điều tôi thích ở mô hình 5D là nó kết nối kế hoạch tăng trưởng với công việc mà con người thực sự làm.</strong> Tôi muốn giới thiệu cuốn sách này đến các nhà lãnh đạo đang dẫn dắt những thay đổi như vậy.</p><footer>Trần Kim Hạnh<span>Giám đốc Nhân sự, Vinamilk · Nguyên Giám đốc Nhân sự khu vực, Abbott</span></footer></blockquote></div>
     </div>
 
     <div class="lsec">
@@ -171,7 +173,7 @@
         <div class="main"><b>Đối tượng chính: Quản lý cấp trung &amp; lãnh đạo khối Thương mại, học viên MBA / Executive Education</b>
           <p><b>Quản lý Sales vùng/khu vực, Quản lý kênh, Trưởng nhóm Key Account, Product/Brand Manager, Marketing Manager, Trade Marketing Manager</b> – những người đứng giữa chiến lược và đội ngũ. Chiến lược được quyết ở cấp trên, nhưng thay đổi có thật sự xảy ra hay không lại phụ thuộc vào cách bạn dẫn dắt đội ngũ mỗi ngày.</p>
           <ul class="gain">
-            <li>Biến định hướng của cấp trên thành ưu tiên và hành động cụ thể cho đội</li>
+            <li>Biến định hướng của cấp trên thành ưu tiên và hành động cụ thể cho đội ngũ</li>
             <li>Tạo ảnh hưởng khi không có quyền quyết định – với cấp trên, đồng cấp và các phòng ban khác</li>
             <li>Dẫn dắt những cuộc trao đổi khó khi đội ngũ e ngại thay đổi</li>
             <li>Chuẩn bị năng lực để bước lên vai trò lãnh đạo cấp cao</li>
@@ -217,7 +219,7 @@
       <div class="t">
         <span class="k">REVIEW SÁCH LEADERSHIP</span>
         <blockquote><p>Người ta đã viết và nói về lãnh đạo và thay đổi cả ngàn năm, nhưng thật không thừa khi ngay lúc này lại được nhắc nhở về tầm quan trọng của chúng – khi AI đang thay đổi công việc và cuộc sống của chúng ta theo một tốc độ mà hiếm ai mường tượng được, thì có một thứ sẽ luôn còn lại: tương tác giữa người và người, và làm sao để tận dụng những tương tác đó để đưa doanh nghiệp đạt được những thành tựu bền vững.</p><p>Đây không phải là cuốn sách dễ đọc dạng self-help, nó mang dáng dấp của một cuốn giáo trình sau đại học. Mình định nghiền hết trong một chuyến bay, nhưng chỉ mấy trang đầu đã nhận ra nó không phải để đọc nhanh – nó thật sự là một practical playbook để đọc với tốc độ có kiểm soát, rồi quay lại nhiều lần để thực hành và tìm công cụ khi gặp tình huống phù hợp.</p></blockquote>
-        <b>Anh Phan Tuấn Thuận</b><small>Country Head, Transmedic Việt Nam</small>
+        <b>Anh Phan Tuấn Thuận</b><small>Dược sĩ, MBA · Country Head, Transmedic Việt Nam</small>
       </div>
     </div>
     <dialog class="rlb" id="lrvd"><img src="assets/review/rv-tuan-thuan.jpg" alt=""></dialog>
@@ -283,10 +285,10 @@
     <div class="lsec">
       <h3>Cuốn sách giúp bạn trả lời</h3>
       <div class="gn">
-        <div><i>🧭</i>Mình phù hợp với con đường nào trong ngành Dược?</div>
-        <div><i>🎒</i>Cần chuẩn bị gì cho 1–3 năm đầu đi làm?</div>
-        <div><i>📈</i>Vì sao có người thăng tiến rất nhanh, có người mãi đứng yên?</div>
-        <div><i>⭐</i>Làm sao tạo dấu ấn sự nghiệp ngay từ những năm đầu?</div>
+        <div><i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></i>Mình phù hợp với con đường nào trong ngành Dược?</div>
+        <div><i><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18"/></svg></i>Cần chuẩn bị gì cho 1–3 năm đầu đi làm?</div>
+        <div><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></i>Vì sao có người thăng tiến rất nhanh, có người mãi đứng yên?</div>
+        <div><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg></i>Làm sao tạo dấu ấn sự nghiệp ngay từ những năm đầu?</div>
       </div>
     </div>
 
@@ -298,6 +300,13 @@
         <div><b>PHẦN II</b><strong>Vượt qua những năm đầu đi làm</strong><ul><li>90 ngày đầu tiên đi làm</li><li>Làm việc với quản lý &amp; đồng nghiệp</li><li>Sai lầm trong 3 năm đầu &amp; cách phòng tránh</li></ul></div>
         <div><b>PHẦN III</b><strong>Tạo dấu ấn trong từng lĩnh vực</strong><ul><li>Bí quyết riêng cho 9 lĩnh vực nghề nghiệp</li><li>Những điều không ai nói trên giảng đường</li></ul></div>
       </div>
+    </div>
+
+    <div class="lsec">
+      <h3>Các chuyên gia nói gì</h3>
+      <p class="sl" style="margin-bottom:4px">Trích nguyên văn từ bìa sau của sách.</p>
+      <p class="sl sw">Vuốt ngang để xem thêm →</p>
+      <div class="pc p4"><blockquote><p>Điều khiến tôi đặc biệt ấn tượng ở cuốn sách này là những chia sẻ về tư duy nghề nghiệp, kỹ năng chuyên môn và trải nghiệm thực tiễn của một dược sĩ đã có gần hai thập kỷ kinh nghiệm trong ngành, từ vị trí nhân viên đến vai trò lãnh đạo. Những chia sẻ tâm huyết ấy mang lại nhiều giá trị thiết thực cho cả sinh viên ngành dược lẫn những dược sĩ đang hành nghề. <strong>Thông qua các câu chuyện và kinh nghiệm được đúc kết, cuốn sách giúp người đọc có cái nhìn rõ ràng hơn về các hướng phát triển nghề nghiệp trong lĩnh vực dược</strong>, từ đó định hướng con đường phù hợp và tìm ra cách thức phát triển bản thân để đạt được thành công.</p><footer>TS.DS. Lưu Nguyễn Nguyệt Trâm<span>Giảng viên Bộ môn Dược Lâm Sàng - Quản Lý Dược · Trường Đại học Y - Dược, Đại học Huế</span></footer></blockquote><blockquote><p>Trong bối cảnh ngành dược đang thay đổi nhanh với sự phát triển của chuỗi bán lẻ và các mô hình kinh doanh mới, cuốn sách mang đến góc nhìn thực tế về những hướng phát triển nghề nghiệp trong ngành. <strong>Đây là một tài liệu hữu ích giúp các dược sĩ trẻ hiểu ngành và chuẩn bị tốt hơn cho hành trình sự nghiệp của mình.</strong></p><footer>Lê Cao Bảo<span>Phó Giám Đốc Marketing FPT Long Châu</span></footer></blockquote><blockquote><p>Trong nhiều năm làm việc và tuyển dụng nhân sự trong ngành dược, tôi nhận ra một khoảng trống rất lớn giữa kiến thức giảng đường và thực tế nghề nghiệp. Cuốn Cẩm nang thực chiến phát triển sự nghiệp dược sĩ của Fiona Trần đã lấp đầy khoảng trống đó một cách rõ ràng và thực tế. <strong>Đây không chỉ là một cuốn sách về nghề dược, mà là một “tấm bản đồ” giúp sinh viên và dược sĩ trẻ hiểu ngành, hiểu mình và chọn đúng hướng đi ngay từ đầu.</strong> Tôi tin rằng nếu đọc cuốn sách này sớm hơn, nhiều bạn trẻ đã có thể tiết kiệm được vài năm loay hoay trên con đường sự nghiệp.</p><footer>Nguyễn Vũ Tú Anh<span>Giám đốc bộ phận Thu hút và Tuyển Dụng Nhân Tài, Abbott Việt Nam</span></footer></blockquote><blockquote><p><strong>Cuốn sách dành cho những ai đang cảm thấy lạc hướng trên hành trình theo đuổi ngành dược.</strong> Những chia sẻ chân thành từ người đi trước giúp người trẻ bớt những trăn trở, tự tin hơn và vững vàng hơn khi bước tiếp trên con đường sự nghiệp.</p><footer>DS. Hồ Tuấn Kiều Trinh<span>Trường Đại học Y Dược TP. Hồ Chí Minh</span></footer></blockquote></div>
     </div>
 
     <div class="lsec">
@@ -398,7 +407,7 @@ dialog.rlb{border:0;padding:0;background:transparent;max-width:94vw}dialog.rlb::
         <p>Hai chuyên gia trong ngành chia sẻ cảm nhận về cuốn sách và những lời khuyên cho Dược sĩ trẻ trên hành trình định hình sự nghiệp – ghi hình tại không gian ra mắt sách ở FAHASA.</p>
         <ul class="gst">
           <li><b>Anh Lê Cao Bảo</b><small>Phó Giám đốc Marketing, FPT Long Châu</small></li>
-          <li><b>Chị Nguyễn Vũ Tú Anh</b><small>Chuyên gia Thu hút &amp; Tuyển dụng nhân tài</small></li>
+          <li><b>Chị Nguyễn Vũ Tú Anh</b><small>Giám đốc bộ phận Thu hút và Tuyển Dụng Nhân Tài, Abbott Việt Nam</small></li>
         </ul>
       </div>
     </div>
