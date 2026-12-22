@@ -42,7 +42,8 @@
 .praise blockquote{margin:0;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:18px 20px}
 .praise p{margin:0 0 10px;font-size:15px}.praise footer{font-weight:700;font-size:14px}.praise footer span{display:block;font-weight:400;color:var(--mute)}
 .aud{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0 16px}.aud>div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}.aud b{color:var(--ink)}.aud>div>b:first-child{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--goldtx);margin-bottom:6px}.aud p,.aud ul{margin:0;font-size:15px}.aud ul{padding-left:18px}.aud li{margin-bottom:4px}
-@media(max-width:700px){.aud{grid-template-columns:1fr}}
+.aud .main{grid-column:1/-1;border:2px solid var(--gold);background:linear-gradient(180deg,#fffaf0,var(--card))}.aud .main b:first-child{font-size:17px}.aud .gain{display:grid;grid-template-columns:1fr 1fr;gap:6px 22px;margin:8px 0 0;padding-left:20px}
+@media(max-width:700px){.aud{grid-template-columns:1fr}.aud .gain{grid-template-columns:1fr}}
 .buy{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
 .price{font-size:15px;color:var(--mute);margin-top:18px;line-height:1.6}
 .qty{display:grid;gap:10px}.qty div{display:flex;align-items:center;gap:14px;justify-content:space-between;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
@@ -157,8 +158,16 @@
       <p class="lede" style="margin-top:6px">A Practical Playbook for Building the Capabilities for Sustainable Growth</p>
       <h3 style="margin-top:18px">Who is this book for?</h3>
       <div class="aud">
-        <div><b>Written primarily for</b><p>Commercial leaders – <b>Commercial Directors, Business Unit Heads</b> and <b>senior Sales and Marketing leaders</b> – who are responsible for leading change in established organizations.</p></div>
-        <div><b>Also useful for</b><ul><li><b>CEOs, Country Managers and General Managers</b> who need a shared language for transformation</li><li><b>Emerging leaders</b></li><li><b>Leadership development professionals</b></li><li><b>Participants in MBA and executive education programs</b></li></ul></div>
+        <div class="main"><b>Written above all for: commercial middle managers</b>
+          <p><b>Regional and Area Sales Managers, Channel Managers, Key Account leads, Product and Brand Managers, Marketing and Trade Marketing Managers</b> – the people who stand between strategy and the team. Strategy is set above you, but whether change actually happens depends on how you lead your team every day.</p>
+          <ul class="gain">
+            <li>Turn direction from above into clear priorities and actions for your team</li>
+            <li>Influence without authority – upwards, across peers and other functions</li>
+            <li>Lead the difficult conversations when your team is wary of change</li>
+            <li>Build the capabilities to step up into senior leadership</li>
+          </ul></div>
+        <div><b>Senior leaders</b><p><b>Commercial Directors, Business Unit Heads and senior Sales &amp; Marketing leaders</b> – use the 5D model to design the transformation journey and build a shared language with their managers.</p></div>
+        <div><b>Also useful for</b><ul><li><b>CEOs, Country Managers and General Managers</b></li><li><b>Emerging leaders</b></li><li><b>Leadership development professionals</b></li><li><b>MBA and executive education participants</b></li></ul></div>
       </div>
       <p>Written in English, the book can be read cover to cover or dipped into chapter by chapter, depending on your organization’s needs or your own development.</p>
       <p>At its centre is the <b>5D Commercial Transformation Model</b> – Diagnose, Define, Design, Deploy, Drive – which connects strategic ambition with real organizational change, plus practical tools such as the Stakeholder Influence Map. AI is treated as an accelerator at every stage.</p>

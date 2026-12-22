@@ -42,7 +42,8 @@
 .praise blockquote{margin:0;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:18px 20px}
 .praise p{margin:0 0 10px;font-size:15px}.praise footer{font-weight:700;font-size:14px}.praise footer span{display:block;font-weight:400;color:var(--mute)}
 .aud{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0 16px}.aud>div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}.aud b{color:var(--ink)}.aud>div>b:first-child{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--goldtx);margin-bottom:6px}.aud p,.aud ul{margin:0;font-size:15px}.aud ul{padding-left:18px}.aud li{margin-bottom:4px}
-@media(max-width:700px){.aud{grid-template-columns:1fr}}
+.aud .main{grid-column:1/-1;border:2px solid var(--gold);background:linear-gradient(180deg,#fffaf0,var(--card))}.aud .main b:first-child{font-size:17px}.aud .gain{display:grid;grid-template-columns:1fr 1fr;gap:6px 22px;margin:8px 0 0;padding-left:20px}
+@media(max-width:700px){.aud{grid-template-columns:1fr}.aud .gain{grid-template-columns:1fr}}
 .buy{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
 .price{font-size:15px;color:var(--mute);margin-top:18px;line-height:1.6}
 .qty{display:grid;gap:10px}.qty div{display:flex;align-items:center;gap:14px;justify-content:space-between;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
@@ -157,8 +158,16 @@
       <p class="lede" style="margin-top:6px">A Practical Playbook for Building the Capabilities for Sustainable Growth</p>
       <h3 style="margin-top:18px">Cuốn sách dành cho ai?</h3>
       <div class="aud">
-        <div><b>Đối tượng chính</b><p>Lãnh đạo thương mại – <b>Giám đốc Thương mại, Business Unit Head</b> và <b>lãnh đạo cấp cao Sales &amp; Marketing</b> – những người chịu trách nhiệm dẫn dắt thay đổi trong các tổ chức đã phát triển ổn định.</p></div>
-        <div><b>Cũng hữu ích cho</b><ul><li><b>CEO, Country Manager, General Manager</b> cần một ngôn ngữ chung về chuyển đổi</li><li><b>Nhà lãnh đạo kế cận</b></li><li><b>Chuyên gia phát triển năng lực lãnh đạo</b></li><li><b>Học viên chương trình MBA và Executive Education</b></li></ul></div>
+        <div class="main"><b>Đối tượng chính: Quản lý cấp trung khối Thương mại</b>
+          <p><b>Quản lý Sales vùng/khu vực, Quản lý kênh, Trưởng nhóm Key Account, Product/Brand Manager, Marketing Manager, Trade Marketing Manager</b> – những người đứng giữa chiến lược và đội ngũ. Chiến lược được quyết ở cấp trên, nhưng thay đổi có thật sự xảy ra hay không lại phụ thuộc vào cách bạn dẫn dắt đội của mình mỗi ngày.</p>
+          <ul class="gain">
+            <li>Biến định hướng của cấp trên thành ưu tiên và hành động cụ thể cho đội</li>
+            <li>Tạo ảnh hưởng khi không có quyền quyết định – với cấp trên, đồng cấp và các phòng ban khác</li>
+            <li>Dẫn dắt những cuộc trao đổi khó khi đội ngũ e ngại thay đổi</li>
+            <li>Chuẩn bị năng lực để bước lên vai trò lãnh đạo cấp cao</li>
+          </ul></div>
+        <div><b>Lãnh đạo cấp cao</b><p><b>Giám đốc Thương mại, Business Unit Head, lãnh đạo Sales &amp; Marketing</b> – dùng mô hình 5D để thiết kế lộ trình chuyển đổi và tạo ngôn ngữ chung với đội ngũ quản lý.</p></div>
+        <div><b>Cũng hữu ích cho</b><ul><li><b>CEO, Country Manager, General Manager</b></li><li><b>Nhà lãnh đạo kế cận</b></li><li><b>Chuyên gia phát triển năng lực lãnh đạo</b></li><li><b>Học viên MBA và Executive Education</b></li></ul></div>
       </div>
       <p>Sách viết bằng tiếng Anh, có thể đọc trọn vẹn theo thứ tự hoặc chọn từng chương theo nhu cầu của tổ chức và bản thân.</p>
       <p>Trung tâm của cuốn sách là <b>mô hình 5D</b> – Diagnose, Define, Design, Deploy, Drive – kết nối tham vọng chiến lược với thay đổi thực sự trong tổ chức, cùng bộ công cụ thực hành như Stakeholder Influence Map. AI được xem là chất xúc tác cho mọi giai đoạn.</p>
