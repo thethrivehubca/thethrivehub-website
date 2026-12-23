@@ -31,9 +31,9 @@
 .bk2{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:44px;align-items:start}
 .bk2 .cv{position:sticky;top:110px}
 .bk2 .cv img{width:100%;border-radius:12px;box-shadow:0 18px 40px #14273d40}
-.bk2 .facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0}
-.bk2 .facts div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14px}
-.bk2 .facts b{display:block;font-size:12px;color:var(--mute);font-weight:600;text-transform:uppercase;letter-spacing:.03em}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 22px}
+.facts div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14px}
+.facts b{display:block;font-size:12px;color:var(--mute);font-weight:600;text-transform:uppercase;letter-spacing:.03em}
 .status{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px;background:light-dark(#e6f4ea,#173826);color:light-dark(#1e6b35,#9fe0b0)}
 .status.pre{background:light-dark(#fff4cc,#3a3214);color:var(--goldtx)}
 .toc{columns:2;column-gap:28px;padding-left:20px;margin:10px 0 0;font-size:15px}.toc li{break-inside:avoid;margin-bottom:6px}
@@ -88,9 +88,9 @@
   .lh .cv img{width:100%;border-radius:12px;box-shadow:0 22px 50px #14273d55}
   .lh .hook{font-size:19px;line-height:1.55;margin:14px 0 0;color:var(--ink)}
   .lh .hook b{color:var(--goldtx)}
-  .kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:22px 0}
+  .kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:22px 0 10px}
   .kp div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 10px;text-align:center}
-  .kp b{display:block;font-size:28px;line-height:1.1;color:var(--goldtx)}.kp small{font-size:13px;color:var(--mute)}
+  .kp small.pb{display:block;font-size:11px;line-height:1.35;margin-top:4px;color:var(--goldtx)}.kp b{display:block;font-size:28px;line-height:1.1;color:var(--goldtx)}.kp small{font-size:13px;color:var(--mute)}
   .lh .cta2{display:flex;flex-wrap:wrap;gap:10px}
   .lsec{margin-top:46px}.lsec>h3{font-size:22px;margin:0 0 6px}.lsec>.sl{color:var(--mute);margin:0 0 16px}
   .gn{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
@@ -111,7 +111,7 @@
   details.more>div{padding:0 18px 18px}
   .sw{display:none}
   @media(min-width:861px){.pc.p4{grid-auto-flow:row;grid-template-columns:1fr 1fr;overflow:visible}}
-  @media(max-width:860px){.sw{display:block}.lh{grid-template-columns:1fr;gap:22px}.lh .cv{max-width:240px;margin:0 auto}.lh h2{font-size:28px}.lh .hook{font-size:17px}
+  @media(max-width:860px){.facts{grid-template-columns:1fr 1fr}.sw{display:block}.lh{grid-template-columns:1fr;gap:22px}.lh .cv{max-width:240px;margin:0 auto}.lh h2{font-size:28px}.lh .hook{font-size:17px}
    .kp{grid-template-columns:repeat(2,minmax(0,1fr))}.gn{grid-template-columns:1fr 1fr}
    .d5{grid-template-columns:1fr}.d5 div{display:grid;grid-template-columns:48px 1fr;column-gap:10px;padding:14px 16px}.d5 b{grid-row:span 2;font-size:30px;align-self:center}.d5 strong{margin:0}
    .pc{grid-auto-columns:86%}}
@@ -128,15 +128,23 @@
         <div class="kp">
           <div><b>5D</b><small>mô hình chuyển đổi</small></div>
           <div><b>20</b><small>chương thực chiến</small></div>
-          <div><b>5</b><small>playbook theo chức năng</small></div>
+          <div><b>5</b><small>playbook thực hành</small><small class="pb">Marketing · Sales · CX · Digital &amp; AI · Liên phòng ban</small></div>
           <div><b>288</b><small>trang · Tiếng Anh</small></div>
+        </div>
+        <div class="facts">
+          <div><b>Tác giả</b>Fiona Trần</div>
+          <div><b>Nhà xuất bản</b>NXB Thế Giới</div>
+          <div><b>Ngôn ngữ</b>Tiếng Anh</div>
+          <div><b>Số trang</b>288 trang</div>
+          <div><b>Khổ sách</b>15,5 × 24 cm</div>
+          <div><b>ISBN</b>978-632-02-1719-9</div>
         </div>
         <div class="cta2"><a class="btn gold" href="#dat-sach" data-book="leadership">Đặt trước ngay</a><a class="btn ghost" href="#l-noi-dung">Xem mục lục</a></div>
       </div>
     </div>
 
     <div class="lsec">
-      <h3>Bạn sẽ làm được gì sau cuốn sách</h3>
+      <h3>Cuốn sách giúp bạn</h3>
       <div class="gn">
         <div><i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></i>Biến định hướng chiến lược thành ưu tiên và hành động cụ thể cho đội ngũ</div>
         <div><i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.6a3.2 3.2 0 0 1 0 6.3M21 20c0-2.6-1.6-4.9-4-5.7"/></svg></i>Tạo ảnh hưởng khi không có quyền quyết định</div>
@@ -195,15 +203,6 @@
         <li class="pt">Part V · The Playbook</li>
         <li>Marketing · Sales · Customer Experience</li><li>Digital, Data &amp; AI · Breaking the Functional Silos</li>
       </ul>
-      </div></details>
-      <details class="more"><summary>Thông tin sách</summary><div class="bk2">
-      <div class="facts">
-        <div><b>Tác giả</b>Fiona Trần</div>
-        <div><b>Nhà xuất bản</b>NXB Thế Giới</div>
-        <div><b>Số trang · Khổ</b>288 trang · 15,5 × 24 cm · Tiếng Anh</div>
-        <div><b>ISBN</b>978-632-02-1719-9</div>
-      </div>
-      <p style="margin:0">Sách viết bằng tiếng Anh, có thể đọc trọn vẹn theo thứ tự hoặc chọn từng chương theo nhu cầu của tổ chức và bản thân.</p>
       </div></details>
     </div>
     <style>
@@ -278,6 +277,14 @@
           <div><b>9</b><small>lĩnh vực nghề Dược</small></div>
           <div><b>220</b><small>trang · Tiếng Việt</small></div>
         </div>
+        <div class="facts">
+          <div><b>Tác giả</b>Dược sĩ Fiona Trần</div>
+          <div><b>Nhà xuất bản</b>NXB Thế Giới</div>
+          <div><b>Ngôn ngữ</b>Tiếng Việt</div>
+          <div><b>Số trang</b>220 trang</div>
+          <div><b>Khổ sách</b>14 × 20 cm</div>
+          <div><b>ISBN</b>978-632-02-0801-2</div>
+        </div>
         <div class="cta2"><a class="btn gold" href="#dat-sach" data-book="cam-nang">Đặt mua cuốn này</a><a class="btn ghost" href="#cn-noi-dung">Xem mục lục</a></div>
       </div>
     </div>
@@ -329,14 +336,6 @@
         <li>Quản lý nhà thuốc · QA/QC · Sản xuất · Supply Chain</li>
         <li>Dược lâm sàng bệnh viện</li>
       </ul>
-      </div></details>
-      <details class="more"><summary>Thông tin sách</summary><div>
-      <div class="facts">
-        <div><b>Tác giả</b>Dược sĩ Fiona Trần</div>
-        <div><b>Nhà xuất bản</b>NXB Thế Giới</div>
-        <div><b>Số trang · Khổ</b>220 trang · 14 × 20 cm</div>
-        <div><b>ISBN</b>978-632-02-0801-2</div>
-      </div>
       </div></details>
       <p style="margin-top:18px"><a class="btn ghost" href="cong-dong.html#tang-sach">Hành trình tặng sách cho các trường</a></p>
     </div>
