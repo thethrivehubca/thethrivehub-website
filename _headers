@@ -1,0 +1,5 @@
+/*
+  Strict-Transport-Security: max-age=31536000
+
+https://thethrivehub-website.thethrivehub.workers.dev/*
+  X-Robots-Tag: noindex
