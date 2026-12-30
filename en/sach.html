@@ -430,7 +430,7 @@ dialog.rlb{border:0;padding:0;background:transparent;max-width:94vw}dialog.rlb::
         <li><small>Email</small>info@TheThriveHubca.com</li>
       </ul>
     </div>
-    <form class="f" name="dat-sach" method="POST" action="/en/cam-on.html" data-netlify="true">
+    <form class="f" name="dat-sach" method="POST" action="/en/cam-on.html" data-netlify="true" netlify-honeypot="website">
       <input type="hidden" name="form-name" value="dat-sach">
       <fieldset class="full" style="border:0;padding:0;margin:0"><legend style="font-weight:600;font-size:14px;margin-bottom:8px">Choose your books and quantities</legend>
         <div class="qty">
@@ -447,6 +447,8 @@ dialog.rlb{border:0;padding:0;background:transparent;max-width:94vw}dialog.rlb::
       <label>Email<input name="email" type="email" autocomplete="email"></label>
       <label class="full">Shipping address (in Vietnam)<input name="dia-chi" required autocomplete="street-address"></label>
       <label class="full">Notes (invoice, order for a school or company…)<textarea name="ghi-chu" rows="2"></textarea></label>
+      <label class="full" style="display:none" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+      <div class="cf-turnstile full" data-sitekey="0x4AAAAAAHJ9ZTiOIDz6RJ1L" data-theme="light"></div>
       <button class="btn gold full" type="submit">Send order</button>
       <div class="ok full" role="status">Thank you! We’ll be in touch soon to confirm your order.</div>
     </form>
@@ -475,5 +477,6 @@ calc();
   <div class="bot">© 2026 The Thrive Hub · Navigating Futures, Building Leaders.</div>
 </footer>
 <script src="../assets/site.js"></script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </body>
 </html>

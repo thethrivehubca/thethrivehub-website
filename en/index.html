@@ -335,13 +335,15 @@ blockquote p{margin:18px 0 14px}blockquote footer{font-weight:700}blockquote foo
         <li><small>Email</small>info@TheThriveHubca.com</li>
       </ul>
     </div>
-    <form class="f" name="dang-ky-tu-van" method="POST" action="/en/cam-on.html" data-netlify="true">
+    <form class="f" name="dang-ky-tu-van" method="POST" action="/en/cam-on.html" data-netlify="true" netlify-honeypot="website">
       <input type="hidden" name="form-name" value="dang-ky-tu-van">
       <label class="full">Full name<input name="ho-ten" required autocomplete="name"></label>
       <label>Phone / Zalo<input name="dien-thoai" type="tel" required autocomplete="tel" inputmode="tel" maxlength="16" pattern="\+?[0-9 ]{9,15}" title="Numbers only, e.g. 0909 123 456 or +84 909 123 456"></label>
       <label>Email<input name="email" type="email" autocomplete="email"></label>
       <label class="full">I’m interested in<select name="quan-tam"><option>Combo Marketing Specialized (3 module)</option><option>A specific course</option><option>Coaching 1:1</option><option>SMS certification</option><option>Consulting / training for my company</option><option>Other</option></select></label>
       <label class="full">Message<textarea name="loi-nhan" rows="3"></textarea></label>
+      <label class="full" style="display:none" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+      <div class="cf-turnstile full" data-sitekey="0x4AAAAAAHJ9ZTiOIDz6RJ1L" data-theme="light"></div>
       <button class="btn gold full" type="submit">Send</button>
       <div class="ok full" role="status">Thank you! The Thrive Hub team will be in touch soon.</div>
     </form>
@@ -358,5 +360,6 @@ blockquote p{margin:18px 0 14px}blockquote footer{font-weight:700}blockquote foo
   <div class="bot">© 2026 The Thrive Hub · Navigating Futures, Building Leaders.</div>
 </footer>
 <script src="../assets/site.js"></script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </body>
 </html>

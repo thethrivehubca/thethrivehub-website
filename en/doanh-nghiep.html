@@ -343,7 +343,7 @@ blockquote p{margin:0 0 8px}blockquote footer{font-weight:700;font-size:14px}
         <li><small>Canada</small>(647) 762-3012</li>
       </ul>
     </div>
-    <form class="f" name="lien-he-doanh-nghiep" method="POST" action="/en/cam-on.html" data-netlify="true">
+    <form class="f" name="lien-he-doanh-nghiep" method="POST" action="/en/cam-on.html" data-netlify="true" netlify-honeypot="website">
       <input type="hidden" name="form-name" value="lien-he-doanh-nghiep">
       <label class="full">Company name<input name="cong-ty" required autocomplete="organization"></label>
       <label>Contact person<input name="nguoi-lien-he" required autocomplete="name"></label>
@@ -361,6 +361,8 @@ blockquote p{margin:0 0 8px}blockquote footer{font-weight:700;font-size:14px}
           <label><input type="checkbox" name="giai-phap" value="Workshop">Workshop / Talkshow</label>
         </div></fieldset>
       <label class="full">Describe your needs<textarea name="nhu-cau" rows="3"></textarea></label>
+      <label class="full" style="display:none" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+      <div class="cf-turnstile full" data-sitekey="0x4AAAAAAHJ9ZTiOIDz6RJ1L" data-theme="light"></div>
       <button class="btn gold full" type="submit">Send request</button>
       <div class="ok full" role="status">Thank you! We’ll be in touch shortly to set up a meeting.</div>
     </form>
@@ -377,5 +379,6 @@ blockquote p{margin:0 0 8px}blockquote footer{font-weight:700;font-size:14px}
   <div class="bot">© 2026 The Thrive Hub · Navigating Futures, Building Leaders.</div>
 </footer>
 <script src="../assets/site.js"></script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </body>
 </html>

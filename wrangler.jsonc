@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "thethrivehub-website",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-30",
+  "observability": { "enabled": true, "traces": { "enabled": true } },
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    // Chỉ hai địa chỉ nhận form chạy qua src/index.js, phần còn lại là file tĩnh (miễn phí, không giới hạn).
+    "run_worker_first": ["/cam-on.html", "/en/cam-on.html"]
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "thethrivehub-forms", "database_id": "e33bcb89-f16b-4de7-b1c0-700154d030d1" }
+  ],
+  // MAIL_TO phải là địa chỉ đã xác minh trong Cloudflare Email Routing. info@ đang chuyển về hộp thư này.
+  "send_email": [{ "name": "EMAIL", "destination_address": "thethrivehubca@gmail.com" }],
+  "vars": { "MAIL_TO": "thethrivehubca@gmail.com", "MAIL_FROM": "website@thethrivehubca.com" }
+  // TURNSTILE_SECRET là secret, lưu trên Cloudflare, không để trong repo.
+}
