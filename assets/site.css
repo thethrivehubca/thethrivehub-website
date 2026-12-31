@@ -86,3 +86,9 @@ form.f .chk{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px}form.f .chk 
 @media(max-width:1440px){.burger{margin-left:0}}
 @media(max-width:560px){.nav{gap:10px}.login{padding:0 14px;font-size:14px;min-height:40px}}
 @media(max-width:350px){.nav{gap:6px}.login{padding:0 10px}}
+/* Nút Mailbox (hình phong thư, dẫn tới hộp thư nội bộ), đứng trước nút Đăng nhập */
+.mailbox-link{display:inline-grid;place-items:center;width:42px;height:42px;border:1px solid #ffffff8c;border-radius:50%;color:#fff;flex:none;text-decoration:none}
+.mailbox-link:hover{background:#fff;color:#14273d}
+@media(max-width:560px){.mailbox-link{width:40px;height:40px}}
+@media(max-width:350px){.mailbox-link{display:none}}
+@media(min-width:1441px) and (max-width:1799px){.nav{gap:10px}.menu a{padding:8px 6px}}
