@@ -92,3 +92,20 @@ form.f .chk{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px}form.f .chk 
 @media(max-width:560px){.mailbox-link{width:40px;height:40px}}
 @media(max-width:350px){.mailbox-link{display:none}}
 @media(min-width:1441px) and (max-width:1799px){.nav{gap:10px}.menu a{padding:8px 6px}}
+
+/* Năm mới 2027: chỉ hiện khi <html> có lớp tet-on (đến hết mùng 11 Tết Đinh Mùi, 16/2/2027, giờ Việt Nam) */
+.tet-strip,.tet-fx{display:none}
+.tet-on .tet-strip{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:4px 10px;padding:7px max(4vw,16px);background:linear-gradient(90deg,var(--deep),#24466a 50%,var(--deep));border-bottom:1px solid #ffc21a40;color:#f6e7bf;font-size:14px;font-weight:500;line-height:1.4;text-align:center}
+.tet-strip svg{flex:none;color:var(--gold)}
+.tet-strip a{color:var(--gold);font-weight:700;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.tet-on .hero{position:relative;overflow:hidden}
+.tet-on .hero>.wrap{position:relative;z-index:1}
+.tet-on .tet-fx{display:block;position:absolute;inset:0;pointer-events:none;z-index:0}
+.tet-fw{position:absolute;inset:0;width:100%;height:100%}
+.tet-mai{position:absolute;top:0;right:0;width:min(56vw,880px);height:auto;transform-origin:100% 0;animation:tetsway 7s ease-in-out infinite alternate;filter:drop-shadow(0 10px 14px #0b162466)}
+@keyframes tetsway{from{transform:rotate(-1deg)}to{transform:rotate(1.2deg)}}
+.tet-petals img{position:absolute;top:var(--y);left:var(--x);width:var(--w);height:auto;filter:blur(var(--b));opacity:0;animation:tetfall var(--t) linear var(--d) infinite}
+@keyframes tetfall{0%{opacity:0;transform:translate(0,0) rotate3d(1,.4,.3,0deg)}8%{opacity:1}35%{transform:translate(-50px,260px) rotate3d(1,.4,.3,220deg)}65%{transform:translate(-25px,520px) rotate3d(.6,1,.2,440deg)}88%{opacity:.85}100%{opacity:0;transform:translate(-130px,800px) rotate3d(1,.3,.5,700deg)}}
+@media(max-width:820px){.tet-mai{width:82vw;top:-6px;opacity:.82}.tet-on .hero h1,.tet-on .hero h1+p{text-shadow:0 2px 14px rgba(20,39,61,.85),0 1px 3px rgba(20,39,61,.6)}.tet-on .hero .tag{text-shadow:0 0 3px rgba(20,39,61,.95),0 0 8px rgba(20,39,61,.9),0 0 16px rgba(20,39,61,.8)}}
+@media(max-width:640px){.tet-on .tet-strip{font-size:13px;padding:6px 12px;flex-wrap:nowrap;gap:6px}.tet-sub{display:none}}
+@media(prefers-reduced-motion:reduce){.tet-petals,.tet-fw{display:none}.tet-mai{animation:none}}
