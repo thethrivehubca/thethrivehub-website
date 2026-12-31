@@ -1,16 +1,21 @@
-// Nhận 3 form của website trên Cloudflare. Mọi trang khác là file tĩnh, không chạy qua đây.
+// Nhận 4 form của website trên Cloudflare. Mọi trang khác là file tĩnh, không chạy qua đây.
 // Form gửi POST tới /cam-on.html hoặc /en/cam-on.html, cùng địa chỉ như khi chạy trên Netlify.
 
 const FORMS = {
   "dang-ky-tu-van": "Đăng ký tư vấn",
+  "dang-ky-khoa-hoc": "Đăng ký khoá học",
   "dat-sach": "Đặt sách",
   "lien-he-doanh-nghiep": "Liên hệ doanh nghiệp",
 };
 
 const LABELS = {
+  "khoa-hoc": "Khoá học",
   "ho-ten": "Họ và tên",
   "dien-thoai": "Điện thoại / Zalo",
   email: "Email",
+  "noi-lam-viec": "Nơi làm việc / Trường học",
+  "vi-tri": "Vị trí / Ngành học",
+  "mong-muon": "Mong muốn khi tham gia",
   "quan-tam": "Quan tâm đến",
   "loi-nhan": "Lời nhắn",
   "sl-cam-nang": "Số lượng Cẩm nang thực chiến",
