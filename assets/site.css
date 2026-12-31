@@ -78,4 +78,11 @@ form.f .chk{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px}form.f .chk 
 @media(max-width:560px){.brand i,.brand b{display:none}.lang a,.lang b{min-width:34px;height:32px;padding:0 6px}}
 @media(max-width:1440px){.lang{margin-left:auto}}
 @media(min-width:1441px){.nav{max-width:1440px}.menu{flex-wrap:nowrap;gap:0}.menu a{white-space:nowrap;padding:8px 9px}.brand i,.brand b{display:none}}
-@media(min-width:1700px){.nav{max-width:1660px}.brand i,.brand b{display:block}}
+@media(min-width:1800px){.nav{max-width:1740px}.brand i,.brand b{display:block}}
+/* Nút Đăng nhập (dẫn tới academy), hiện ở mọi cỡ màn hình */
+.login{display:inline-flex;align-items:center;min-height:42px;padding:0 18px;border:1px solid #ffffff8c;border-radius:999px;color:#fff;font-size:15px;font-weight:700;text-decoration:none;white-space:nowrap;flex:none}
+.login:hover{background:#fff;color:#14273d}
+@media(min-width:1441px){.nav{gap:14px}}
+@media(max-width:1440px){.burger{margin-left:0}}
+@media(max-width:560px){.nav{gap:10px}.login{padding:0 14px;font-size:14px;min-height:40px}}
+@media(max-width:350px){.nav{gap:6px}.login{padding:0 10px}}
