@@ -109,12 +109,11 @@ async function passedTurnstile(token, ip, env) {
   return (await response.json()).success === true;
 }
 
-function sendEmail(env, form, lang, name, data) {
+async function sendEmail(env, form, lang, name, data) {
   const rows = Object.entries(data).map(([key, value]) => [LABELS[key], value]);
   rows.push(["Trang", lang === "en" ? "Tiếng Anh" : "Tiếng Việt"]);
   const message = {
     from: { email: env.MAIL_FROM, name: "Website The Thrive Hub" },
-    to: env.MAIL_TO,
     subject: `[Website] ${FORMS[form]}: ${name.replace(/\s+/g, " ").slice(0, 80)}`,
     text: rows.map(([label, value]) => `${label}: ${value}`).join("\n"),
     html: `<h2>${FORMS[form]}</h2><table cellpadding="6">${rows
@@ -122,7 +121,13 @@ function sendEmail(env, form, lang, name, data) {
       .join("")}</table>`,
   };
   if (/^[^\s@<>,;]+@[^\s@<>,;]+\.[^\s@<>,;]+$/.test(data.email || "")) message.replyTo = data.email;
-  return env.EMAIL.send(message);
+  try {
+    return await env.EMAIL.send({ ...message, to: env.MAIL_TO });
+  } catch (error) {
+    // info@ không nhận được (ví dụ chưa xác minh trên Cloudflare) thì gửi về hộp thư dự phòng.
+    console.error(JSON.stringify({ step: "email_primary", error: String(error) }));
+    return env.EMAIL.send({ ...message, to: env.MAIL_FALLBACK });
+  }
 }
 
 function escapeHtml(text) {

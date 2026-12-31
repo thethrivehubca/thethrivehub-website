@@ -17,8 +17,13 @@
   "d1_databases": [
     { "binding": "DB", "database_name": "thethrivehub-forms", "database_id": "e33bcb89-f16b-4de7-b1c0-700154d030d1" }
   ],
-  // MAIL_TO phải là địa chỉ đã xác minh trong Cloudflare Email Routing. info@ đang chuyển về hộp thư này.
-  "send_email": [{ "name": "EMAIL", "destination_address": "thethrivehubca@gmail.com" }],
-  "vars": { "MAIL_TO": "thethrivehubca@gmail.com", "MAIL_FROM": "website@thethrivehubca.com" }
+  // Thư báo của form vào info@ (Mailbox). Gửi info@ lỗi thì gửi về MAIL_FALLBACK.
+  // Cả hai phải là địa chỉ đã xác minh trong Cloudflare Email Routing (Destination addresses).
+  "send_email": [{ "name": "EMAIL", "allowed_destination_addresses": ["info@thethrivehubca.com", "thethrivehubca@gmail.com"] }],
+  "vars": {
+    "MAIL_TO": "info@thethrivehubca.com",
+    "MAIL_FALLBACK": "thethrivehubca@gmail.com",
+    "MAIL_FROM": "website@thethrivehubca.com"
+  }
   // TURNSTILE_SECRET là secret, lưu trên Cloudflare, không để trong repo.
 }
